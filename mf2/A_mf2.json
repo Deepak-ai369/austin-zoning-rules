@@ -1,0 +1,61 @@
+{
+ "chunk_id": "c001",
+ "clause_id": "25-2-492(D)",
+ "rules": [
+  {
+   "metric": "FRONT YARD",
+   "metric_key": "front_yard",
+   "value": 25,
+   "unit": "feet",
+   "clause_id": "25-2-492(D)",
+   "conditions": [
+    "MF-2 column"
+   ],
+   "quote": "| FRONT YARD: | 40 | 40 | 25 | 25 | 25 | <sup> 4 </sup> | <sup> 5 </sup> | 25 | 25 | 25 | 25 | 25 | 15 | 15 | 15 | \u2014 | 25 | 25 | 15 | 50 | 25 | 10 | 10 | \u2014 | \u2014 | 25 | 10 | 10 | 50 | 25 | \u2014 | \u2014 | 75 | 25 | <sup> 15 </sup> | 100 | <sup> 17 </sup> |"
+  },
+  {
+   "metric": "INTERIOR SIDE YARD",
+   "metric_key": "interior_side_yard",
+   "value": 5,
+   "unit": "feet",
+   "clause_id": "25-2-492(D)",
+   "conditions": [
+    "MF-2 column"
+   ],
+   "quote": "| INTERIOR SIDE YARD: | 10 | 10 | 5 | 5 | 5 | <sup> 4 </sup> | 10 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | \u2014 | 5 | 5 | 5 | 20 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 5 | \u2014 | \u2014 | 25 | <sup> 13 </sup> | <sup> 13 </sup> | <sup> 13 </sup> | <sup> 14 </sup> | 10 | <sup> 15 </sup> | 100 | <sup> 17 </sup> |"
+  },
+  {
+   "metric": "REAR YARD",
+   "metric_key": "rear_yard",
+   "value": 10,
+   "unit": "feet",
+   "clause_id": "25-2-492(D)",
+   "conditions": [
+    "MF-2 column"
+   ],
+   "quote": "| REAR YARD: | 20 | 20 | 10 | 10 | 10 | <sup> 4 </sup> | <sup> 5 </sup> | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | \u2014 | 5 | 5 | 5 | 20 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 25 | \u2014 | \u2014 | 25 | <sup> 13 </sup> | <sup> 13 </sup> | <sup> 13 </sup> | <sup> 14 </sup> | 10 | <sup> 15 </sup> | 100 | <sup> 17 </sup> |"
+  },
+  {
+   "metric": "MAXIMUM HEIGHT",
+   "metric_key": "height",
+   "value": "40 or 3 stories",
+   "unit": "feet",
+   "clause_id": "25-2-492(D)",
+   "conditions": [
+    "MF-2 column"
+   ],
+   "quote": "| MAXIMUM HEIGHT: | 35 | 35 | 35 | 35 | 35 | <sup> 4 </sup> | <sup> 5 </sup> | 35 | 35 | 40 | 40 or 3 stories | 40 | 60 | 60 | 90 | \u2014 | 35 or 2 stories | 40 or 3 stories | 60 | 40 | 40 or 3 stories | 60 | 200 | 350 | 120 | 25 or 1 story <sup> 11 </sup> | 60 | 60 | <sup> 12 </sup> | 60 | 120 | 60 | 45 | 35 | <sup> 15 </sup> | 60 | <sup> 17 </sup> |"
+  },
+  {
+   "metric": "MAXIMUM BUILDING COVERAGE",
+   "metric_key": "building_coverage",
+   "value": 50,
+   "unit": "percent",
+   "clause_id": "25-2-492(D)",
+   "conditions": [
+    "MF-2 column"
+   ],
+   "quote": "| MAXIMUM BUILDING COVERAGE: | \u2014 | 20% | 35% | 40% | 40% | <sup> 4 </sup> | 40% | 40% | 40% | 45% | 50% | 55% | 60% | 60% | 70% | \u2014 | 35% | 50% | 60% | 25% | 50% | 75% | 50% | 100% | 100% | \u2014 | 95% | 95% | 85% | 50% | 75% | 75% | 40% | 12,000 | <sup> 15 </sup> | \u2014 | <sup> 17 </sup> |"
+  }
+ ]
+}
