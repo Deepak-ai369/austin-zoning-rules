@@ -1,0 +1,163 @@
+{
+ "chunk_id": "c005",
+ "clause_id": "25-2-779",
+ "rules": [
+  {
+   "metric": "projection into a required yard",
+   "metric_key": "projection",
+   "value": 3,
+   "unit": "feet",
+   "clause_id": "25-2-779(F)(6)",
+   "conditions": [
+    "one-story uncovered porch, stoop or steps",
+    "pass B"
+   ],
+   "quote": "A one-story uncovered porch, stoop, or steps may project three feet into a required yard."
+  },
+  {
+   "metric": "projection into a required yard",
+   "metric_key": "projection",
+   "value": 2,
+   "unit": "feet",
+   "clause_id": "25-2-779(F)(6)",
+   "conditions": [
+    "eaves, sills, chimneys and similar features",
+    "pass B"
+   ],
+   "quote": "A windowsill, belt course, cornice, flue, chimney, eave, awning, box window, or cantilevered bay window may project two feet into a required yard. The two-foot limitation does not apply to a feature required for a passive energy design."
+  },
+  {
+   "metric": "Subchapter F applicability",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-2-779(I)",
+   "conditions": [
+    "except as provided in Subsection (J)",
+    "pass B"
+   ],
+   "quote": "Subchapter F (Residential Design and Compatibility Standards) does not apply to a property zoned family residence (SF-3) district or more restrictive except as provided in Subsection (J)."
+  },
+  {
+   "metric": "maximum unit size",
+   "metric_key": "unit_size",
+   "value": 2300,
+   "unit": "square feet",
+   "clause_id": "25-2-779(J)",
+   "conditions": [
+    "pass B"
+   ],
+   "quote": "The maximum unit size is 2,300 square feet."
+  },
+  {
+   "metric": "gross floor area",
+   "metric_key": "gfa",
+   "value": 1650,
+   "unit": "square feet",
+   "clause_id": "25-2-779(J)",
+   "conditions": [
+    "inside the Subchapter F 1.2.1 area",
+    "greater of 1,650 sq ft or FAR 0.55",
+    "pass B"
+   ],
+   "quote": "The gross floor area may not exceed the greater of 1,650 square feet or a floor-to-area ratio of 0.55."
+  },
+  {
+   "metric": "maximum impervious cover",
+   "metric_key": "impervious_cover",
+   "value": null,
+   "unit": "percent",
+   "clause_id": "25-2-779(H)",
+   "conditions": [
+    "inherits the base district maximum",
+    "pass B"
+   ],
+   "quote": "The maximum impervious cover is the maximum allowed in the base zoning district regulations."
+  },
+  {
+   "metric": "maximum building coverage",
+   "metric_key": "building_coverage",
+   "value": null,
+   "unit": "percent",
+   "clause_id": "25-2-779(G)",
+   "conditions": [
+    "SF-3 or more restrictive",
+    "pass B"
+   ],
+   "quote": "Building cover limits do not apply to a property zoned family residence (SF-3) district or more restrictive."
+  },
+  {
+   "metric": "minimum rear yard setback",
+   "metric_key": "rear_yard",
+   "value": 5,
+   "unit": "feet",
+   "clause_id": "25-2-779(F)(4)(d)(i)",
+   "conditions": [
+    "zero feet for a shared rear line with a small re-subdivision",
+    "pass B"
+   ],
+   "quote": "five feet; or"
+  },
+  {
+   "metric": "minimum front yard setback",
+   "metric_key": "front_yard",
+   "value": 10,
+   "unit": "feet",
+   "clause_id": "25-2-779(F)(4)(c)(i)",
+   "conditions": [
+    "five feet if the lot is a flag lot",
+    "pass B"
+   ],
+   "quote": "10 feet; or"
+  },
+  {
+   "metric": "minimum side yard setback",
+   "metric_key": "interior_side_yard",
+   "value": 5,
+   "unit": "feet",
+   "clause_id": "25-2-779(F)(4)(b)(i)",
+   "conditions": [
+    "zero feet in the flag-lot and shared-line cases",
+    "pass B"
+   ],
+   "quote": "five feet;"
+  },
+  {
+   "metric": "minimum street side yard setback",
+   "metric_key": "street_side_yard",
+   "value": 10,
+   "unit": "feet",
+   "clause_id": "25-2-779(F)(4)(a)(ii)",
+   "conditions": [
+    "Level 2, 3 or 4 street",
+    "pass B"
+   ],
+   "quote": "on a Level 2, Level 3, or Level 4 street is 10 feet from the property line."
+  },
+  {
+   "metric": "minimum street side yard setback",
+   "metric_key": "street_side_yard",
+   "value": 5,
+   "unit": "feet",
+   "clause_id": "25-2-779(F)(4)(a)(i)",
+   "conditions": [
+    "Level 1 street",
+    "greater of 5 ft from property line or 10 ft from curb",
+    "pass B"
+   ],
+   "quote": "on a Level 1 street is the greater of five feet from the property line or 10 feet from curb, or in the absence of curbs, from the edge of the pavement; or"
+  },
+  {
+   "metric": "lot area",
+   "metric_key": "lot_area",
+   "value": 1800,
+   "unit": "square feet",
+   "clause_id": "25-2-779(F)(1)",
+   "conditions": [
+    "at least 1,800 and less than 5,750 square feet",
+    "pass B"
+   ],
+   "quote": "A lot must be at least 1,800 square feet but less than 5,750 square feet."
+  }
+ ]
+}

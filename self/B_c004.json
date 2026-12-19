@@ -1,0 +1,31 @@
+{
+ "chunk_id": "c004",
+ "clause_id": "25-2-778",
+ "rules": [
+  {
+   "metric": "minimum front yard setback (interior lot, both sides developed)",
+   "metric_key": "front_yard",
+   "value": null,
+   "unit": "feet",
+   "clause_id": "25-2-778(D)(1)",
+   "conditions": [
+    "average of the setbacks of the principal structures on the side lots",
+    "pass B"
+   ],
+   "quote": "If the lots on both sides of an interior lot are legally developed, the minimum front yard setback of the interior lot is equal to the average of the setbacks of the principal structures on the side lots."
+  },
+  {
+   "metric": "minimum front yard setback",
+   "metric_key": "front_yard",
+   "value": null,
+   "unit": "feet",
+   "clause_id": "25-2-778(B)",
+   "conditions": [
+    "single-family residential use",
+    "lesser of the 25-2-492 setback or the average under (D)/(E)",
+    "pass B"
+   ],
+   "quote": "The minimum front yard setback is the lesser of:"
+  }
+ ]
+}

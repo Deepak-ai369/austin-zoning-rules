@@ -1,0 +1,39 @@
+{
+ "chunk_id": "c022",
+ "clause_id": "Subchapter F 3.3",
+ "rules": [
+  {
+   "metric": "gross floor area exclusions",
+   "metric_key": "gfa",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 3.3.2",
+   "conditions": [
+    "subject to the limitations in paragraph C"
+   ],
+   "quote": "Subject to the limitations in paragraph C below, the following parking areas and structures are excluded from gross floor area for purposes of this Subchapter:"
+  },
+  {
+   "metric": "parking exemption cap",
+   "metric_key": "gfa",
+   "value": 450,
+   "unit": "square feet",
+   "clause_id": "Subchapter F 3.3.2(C)",
+   "conditions": [
+    "one exemption per site"
+   ],
+   "quote": "An applicant may receive only one 450-square foot exemption per site under paragraph A. An applicant who receives a 450-square foot exemption may receive an additional 200-foot exemption for the same site under paragraph B, but only for an attached parking area used to meet the minimum accessible spaces requirement."
+  },
+  {
+   "metric": "low enclosed area exclusion",
+   "metric_key": "gfa",
+   "value": 5,
+   "unit": "feet",
+   "clause_id": "Subchapter F 3.3.4",
+   "conditions": [
+    "enclosed area five feet or less in height"
+   ],
+   "quote": "An enclosed area shall be excluded from the calculation of gross floor area if it is five feet or less in height. For purposes of this subsection:"
+  }
+ ]
+}

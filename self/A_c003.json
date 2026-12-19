@@ -1,0 +1,192 @@
+{
+ "chunk_id": "c003",
+ "clause_id": "25-2-773",
+ "rules": [
+  {
+   "metric": "minimum lot area",
+   "metric_key": "lot_area",
+   "value": 5750,
+   "unit": "square feet",
+   "clause_id": "25-2-773(B)(1)",
+   "conditions": [
+    "duplex, two-unit, three-unit residential use",
+    "pass A"
+   ],
+   "quote": "minimum lot area is 5,750 square feet;"
+  },
+  {
+   "metric": "minimum front yard setback",
+   "metric_key": "front_yard",
+   "value": 15,
+   "unit": "feet",
+   "clause_id": "25-2-773(B)(2)",
+   "conditions": [
+    "duplex, two-unit, three-unit residential use",
+    "pass A"
+   ],
+   "quote": "minimum front yard setback is 15 feet;"
+  },
+  {
+   "metric": "minimum rear yard setback",
+   "metric_key": "rear_yard",
+   "value": 5,
+   "unit": "feet",
+   "clause_id": "25-2-773(B)(3)(b)",
+   "conditions": [
+    "lot adjacent to an alley or to a multifamily-or-less-restrictive lot",
+    "pass A"
+   ],
+   "quote": "five feet when the lot is adjacent to:"
+  },
+  {
+   "metric": "minimum street-side yard setback",
+   "metric_key": "street_side_yard",
+   "value": 5,
+   "unit": "feet",
+   "clause_id": "25-2-773(B)(4)(a)",
+   "conditions": [
+    "corner lot on a Level 1 street",
+    "greater of 5 ft from property line or 10 ft from curb",
+    "pass A"
+   ],
+   "quote": "on a Level 1 street is the greater of five feet from the property line or 10 feet from curb, or in the absence of curbs, from the edge of the pavement; or"
+  },
+  {
+   "metric": "minimum street-side yard setback",
+   "metric_key": "street_side_yard",
+   "value": 10,
+   "unit": "feet",
+   "clause_id": "25-2-773(B)(4)(b)",
+   "conditions": [
+    "corner lot on a Level 2, 3 or 4 street",
+    "pass A"
+   ],
+   "quote": "on a Level 2, Level 3, or Level 4 street is 10 feet from the property line;"
+  },
+  {
+   "metric": "minimum street-facing entrances",
+   "metric_key": "entrances",
+   "value": 1,
+   "unit": "entrances",
+   "clause_id": "25-2-773(B)(5)",
+   "conditions": [
+    "duplex, two-unit, three-unit residential use",
+    "pass A"
+   ],
+   "quote": "minimum number of street-facing entrances is one;"
+  },
+  {
+   "metric": "maximum building coverage",
+   "metric_key": "building_coverage",
+   "value": 40,
+   "unit": "percent",
+   "clause_id": "25-2-773(B)(6)",
+   "conditions": [
+    "duplex, two-unit, three-unit residential use",
+    "pass A"
+   ],
+   "quote": "maximum building coverage is 40 percent; and"
+  },
+  {
+   "metric": "maximum impervious cover",
+   "metric_key": "impervious_cover",
+   "value": 45,
+   "unit": "percent",
+   "clause_id": "25-2-773(B)(7)",
+   "conditions": [
+    "duplex, two-unit, three-unit residential use",
+    "pass A"
+   ],
+   "quote": "maximum impervious cover is 45 percent."
+  },
+  {
+   "metric": "maximum floor-to-area ratio for the site",
+   "metric_key": "far",
+   "value": 0.55,
+   "unit": "ratio",
+   "clause_id": "25-2-773(E)(3)",
+   "conditions": [
+    "duplex or two-unit use",
+    "greater of 0.55 or 3,200 square feet",
+    "inside the Subchapter F 1.2.1 area",
+    "pass A"
+   ],
+   "quote": "The maximum floor-to-area ratio for the site is the greater of 0.55 or 3,200 square feet."
+  },
+  {
+   "metric": "maximum floor-to-area ratio for the site",
+   "metric_key": "far",
+   "value": 0.65,
+   "unit": "ratio",
+   "clause_id": "25-2-773(E)(3)",
+   "conditions": [
+    "three-unit use",
+    "greater of 0.65 or 4,350 square feet",
+    "inside the Subchapter F 1.2.1 area",
+    "pass A"
+   ],
+   "quote": "The maximum floor-to-area ratio for the site is the greater of 0.65 or 4,350 square feet."
+  },
+  {
+   "metric": "maximum dwelling unit size",
+   "metric_key": "unit_size",
+   "value": 0.4,
+   "unit": "ratio",
+   "clause_id": "25-2-773(E)(3)",
+   "conditions": [
+    "greater of 0.4 or 2,300 square feet",
+    "not an existing dwelling unit",
+    "pass A"
+   ],
+   "quote": "Except for an existing dwelling unit, a dwelling unit may not exceed the greater of 0.4 or 2,300 square feet."
+  },
+  {
+   "metric": "porch setback from front lot line",
+   "metric_key": "front_yard",
+   "value": 15,
+   "unit": "feet",
+   "clause_id": "25-2-773(C)(1)(b)",
+   "conditions": [
+    "porch projecting into the front yard",
+    "pass A"
+   ],
+   "quote": "A porch that projects into the front yard must be at least 15 feet from the front lot line."
+  },
+  {
+   "metric": "porch roof setback from front lot line",
+   "metric_key": "front_yard",
+   "value": 13,
+   "unit": "feet",
+   "clause_id": "25-2-773(C)(1)(c)",
+   "conditions": [
+    "porch roof or overhang",
+    "pass A"
+   ],
+   "quote": "A porch roof or overhang must be at least 13 feet from the front lot line."
+  },
+  {
+   "metric": "front yard impervious cover",
+   "metric_key": "impervious_cover",
+   "value": 40,
+   "unit": "percent",
+   "clause_id": "25-2-773(C)(2)",
+   "conditions": [
+    "front yard",
+    "pass A"
+   ],
+   "quote": "Impervious cover in a front yard may not exceed 40 percent."
+  },
+  {
+   "metric": "parking spaces in front street yard",
+   "metric_key": "other",
+   "value": 4,
+   "unit": "parking spaces",
+   "clause_id": "25-2-773(C)(2)",
+   "conditions": [
+    "front street yard, or front plus side street yard on a corner lot",
+    "pass A"
+   ],
+   "quote": "Not more than four parking spaces may be located in the front street yard, or for a corner lot, not more than four parking spaces may be located in the front street yard and side street yard combined."
+  }
+ ]
+}

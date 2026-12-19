@@ -1,0 +1,33 @@
+{
+ "chunk_id": "c029",
+ "source_chunk": "c029",
+ "clause_id": "25-2-57",
+ "pass": "B",
+ "instruction": "Pass B: code reviewer audit, read bottom-up. Record each provision that defines, measures, or bounds a quantity a parcel evaluator must apply, including measurement-method provisions that set no number.",
+ "rules": [
+  {
+   "rule_id": "SF3-DESIG-USE",
+   "metric": "SF-3 designated uses",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-2-57",
+   "conditions": [
+    "moderate density single-family residential use and a duplex use"
+   ],
+   "quote": "Family residence (SF-3) district is the designation for a moderate density single-family residential use and a duplex use"
+  },
+  {
+   "rule_id": "SF3-DESIG-LOT-MIN",
+   "metric": "minimum lot area for SF-3 designation",
+   "metric_key": "lot_area",
+   "value": 5750,
+   "unit": "square feet",
+   "clause_id": "25-2-57",
+   "conditions": [
+    "duplex use on a lot of at least 5,750 square feet"
+   ],
+   "quote": "on a lot that is a minimum of 5,750 square feet."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "chunk_id": "c021",
+ "clause_id": "Subchapter F 3.2",
+ "rules": [
+  {
+   "metric": "building line",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 3.2",
+   "conditions": [
+    "parallel to the front lot line at the closest point of the structure"
+   ],
+   "quote": "In this Subchapter, BUILDING LINE means a line that is parallel to the front lot line and that intersects the principal residential structure at the point where the structure is closest to the front lot line, including any allowed projections into the front yard setback. See Figure 21."
+  }
+ ]
+}

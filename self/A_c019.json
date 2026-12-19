@@ -1,0 +1,17 @@
+{
+ "chunk_id": "c019",
+ "clause_id": "Subchapter F 2.9",
+ "rules": [
+  {
+   "metric": "NP combining district modifications",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 2.9",
+   "conditions": [
+    "under Section 25-2-1406"
+   ],
+   "quote": "Under Section 25-2-1406 of the Code, an ordinance zoning or rezoning property as a neighborhood plan (NP) combining district may modify certain development standards of this Subchapter."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "chunk_id": "c012",
+ "clause_id": "Subchapter F 2.2",
+ "rules": [
+  {
+   "metric": "height limit exceptions do not apply",
+   "metric_key": "height",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 2.2",
+   "conditions": [
+    "except chimney, vent, antenna, or energy equipment"
+   ],
+   "quote": "Section 25-2-531 (Height Limit Exceptions) does not apply to development subject to this Subchapter, except for a chimney, vent, antenna, or energy conservation or production equipment or feature not designed for occupancy. Building height shall be measured under the requirements defined in Section 3.4."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "chunk_id": "c024",
+ "clause_id": "Subchapter F 3.5",
+ "rules": [
+  {
+   "metric": "natural grade definition",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 3.5.1",
+   "conditions": [
+    "grade before modification; for pre-October 1, 2006 sites, the grade then existing"
+   ],
+   "quote": "In this Subchapter, NATURAL GRADE is:"
+  }
+ ]
+}

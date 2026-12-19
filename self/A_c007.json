@@ -1,0 +1,17 @@
+{
+ "chunk_id": "c007",
+ "clause_id": "Subchapter F 1.1",
+ "rules": [
+  {
+   "metric": "buildable area",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 1.1",
+   "conditions": [
+    "purpose provision, sets no number"
+   ],
+   "quote": "This Subchapter is intended to minimize the impact of new construction, remodeling, and additions to existing buildings on surrounding properties in residential neighborhoods by defining an acceptable buildable area for each lot within which new development may occur. The standards are designed to protect the character of Austin's older neighborhoods by ensuring that new construction and additions are compatible in scale and bulk with existing neighborhoods."
+  }
+ ]
+}

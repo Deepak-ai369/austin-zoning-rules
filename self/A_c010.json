@@ -1,0 +1,28 @@
+{
+ "chunk_id": "c010",
+ "clause_id": "Subchapter F 1.4",
+ "rules": [
+  {
+   "metric": "conflict resolution",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 1.4.1",
+   "conditions": [
+    "supersedes 25-1-21, 25-2-492, 25-2-555, 25-2-773, 25-2-778, 25-2-779, 25-4-232"
+   ],
+   "quote": "To the extent of conflict, this Subchapter supersedes:"
+  },
+  {
+   "metric": "conflict resolution",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 1.4.2",
+   "conditions": [
+    "urban home, cottage, secondary apartment, NP/NC/HD ordinances"
+   ],
+   "quote": "To the extent of conflict, the following provisions supersede this Subchapter:"
+  }
+ ]
+}

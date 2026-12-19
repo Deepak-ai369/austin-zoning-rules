@@ -1,0 +1,17 @@
+{
+ "chunk_id": "c015",
+ "clause_id": "Subchapter F 2.5",
+ "rules": [
+  {
+   "metric": "side yard setback source",
+   "metric_key": "interior_side_yard",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 2.5",
+   "conditions": [
+    "no separate Subchapter F number"
+   ],
+   "quote": "All structures shall comply with the side yard setbacks prescribed by other provisions of this Code."
+  }
+ ]
+}

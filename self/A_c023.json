@@ -1,0 +1,28 @@
+{
+ "chunk_id": "c023",
+ "clause_id": "Subchapter F 3.4",
+ "rules": [
+  {
+   "metric": "height measurement datum",
+   "metric_key": "height",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 3.4.1",
+   "conditions": [
+    "average of highest and lowest grades adjacent to the building"
+   ],
+   "quote": "Height shall be measured vertically from the average of the highest and lowest grades adjacent to the building to:"
+  },
+  {
+   "metric": "grade used for height",
+   "metric_key": "height",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 3.4.2",
+   "conditions": [
+    "natural grade if in the 100-year floodplain"
+   ],
+   "quote": "The grade used in the measurement of height for a building or setback plane shall be the lower of natural grade or finished grade, except height shall be measured from natural grade if the site is located in the 100-year floodplain."
+  }
+ ]
+}

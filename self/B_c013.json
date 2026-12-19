@@ -1,0 +1,17 @@
+{
+ "chunk_id": "c013",
+ "clause_id": "Subchapter F 2.3",
+ "rules": [
+  {
+   "metric": "average front yard setback method",
+   "metric_key": "front_yard",
+   "value": 4,
+   "unit": "structures",
+   "clause_id": "Subchapter F 2.3(B)(2)",
+   "conditions": [
+    "four closest structures built within fifty feet of the front lot line on the same side of the block"
+   ],
+   "quote": "Except as provided in paragraph 3, average front yard setback is determined using the front yard setback of the four principal residential structures that are: (a) built within fifty feet of the front lot line; and (b) closest to, and on the same side of the block, as the property subject to the setback required by this section."
+  }
+ ]
+}

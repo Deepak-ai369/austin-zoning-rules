@@ -1,0 +1,28 @@
+{
+ "chunk_id": "c016",
+ "clause_id": "Subchapter F 2.6",
+ "rules": [
+  {
+   "metric": "setback plane limit",
+   "metric_key": "setback_plane",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 2.6",
+   "conditions": [
+    "except as authorized by subsection D"
+   ],
+   "quote": "This subsection prescribes side and rear setback planes in order to minimize the impact of new development and rear development on adjacent properties. A structure may not extend beyond a setback plane except as authorized by subsection D. below. The height of a setback plane shall be measured under the requirements defined in Section 3.4."
+  },
+  {
+   "metric": "setback plane portion geometry",
+   "metric_key": "setback_plane",
+   "value": 40,
+   "unit": "feet",
+   "clause_id": "Subchapter F 2.6(A)",
+   "conditions": [
+    "15-foot horizontal line per 40-foot portion"
+   ],
+   "quote": "Side Setback Plane. Except as provided in subsection B. below, an inwardly sloping 45-degree angle side setback plane begins at a horizontal line 15 feet directly above the side property line. The 15-foot height of the horizontal line is established for 40-foot deep portions of the lot beginning at the building line and extending to the rear of the lot, except that the last portion at the rear of the lot may be less than 40 feet deep. See Figures 3 through 5."
+  }
+ ]
+}

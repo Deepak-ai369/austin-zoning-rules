@@ -1,0 +1,73 @@
+{
+ "chunk_id": "c026",
+ "source_chunk": "c026",
+ "clause_id": "25-1-22",
+ "pass": "B",
+ "instruction": "Pass B: code reviewer audit, read bottom-up. Record each provision that defines, measures, or bounds a quantity a parcel evaluator must apply, including measurement-method provisions that set no number.",
+ "rules": [
+  {
+   "rule_id": "MEAS-DISTANCE-FROM-STRUCTURE",
+   "metric": "distance from a structure to a line",
+   "metric_key": "other",
+   "value": null,
+   "unit": "feet",
+   "clause_id": "25-1-22(E)",
+   "conditions": [
+    "measured from the exterior face of the nearest wall or vertical support",
+    "for a structure without a wall or vertical support the building official determines the point of measurement"
+   ],
+   "quote": "A distance from a structure to a line or location is measured from the exterior face of the nearest wall or vertical support of the structure to the line or location."
+  },
+  {
+   "rule_id": "MEAS-REAR-LOT-LINE-LENGTH",
+   "metric": "rear lot line length for irregular lots",
+   "metric_key": "other",
+   "value": 10,
+   "unit": "feet",
+   "clause_id": "25-1-22(D)(1)",
+   "conditions": [
+    "irregularly shaped lot or a lot bounded by only three lot lines",
+    "the line is parallel to the front lot line and at the most distant location from it"
+   ],
+   "quote": "a line ten feet long;"
+  },
+  {
+   "rule_id": "MEAS-LOT-WIDTH",
+   "metric": "lot width measurement lines",
+   "metric_key": "lot_width",
+   "value": 20,
+   "unit": "feet",
+   "clause_id": "25-1-22(C)",
+   "conditions": [
+    "except as otherwise provided in this title"
+   ],
+   "quote": "lot width is measured at the front setback line and at a distance of 20 feet to the rear of the front setback line."
+  },
+  {
+   "rule_id": "MEAS-LOT-DEPTH",
+   "metric": "lot depth",
+   "metric_key": "other",
+   "value": null,
+   "unit": "feet",
+   "clause_id": "25-1-22(B)",
+   "conditions": [
+    "horizontal distance between the mid-point of the front lot line and the midpoint of the rear lot line"
+   ],
+   "quote": "Lot depth is the horizontal distance between the mid-point of the front lot line and the midpoint of the rear lot line."
+  },
+  {
+   "rule_id": "MEAS-LOT-AREA",
+   "metric": "lot area",
+   "metric_key": "lot_area",
+   "value": null,
+   "unit": "square feet",
+   "clause_id": "25-1-22(A)",
+   "conditions": [
+    "net horizontal area within the lot lines",
+    "excludes the portion that provides street access if the lot is a flag lot",
+    "excludes the portion below 492.8 feet of elevation above sea level if the lot is adjacent to Lake Austin"
+   ],
+   "quote": "Lot area is the net horizontal area within the lot lines, excluding the portion of the lot: \n (1) \n that provides street access, if the lot is a flag lot; or \n (2) \n that is located below 492.8 feet of elevation above sea level, if the lot is adjacent to Lake Austin."
+  }
+ ]
+}

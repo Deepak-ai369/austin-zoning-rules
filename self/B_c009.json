@@ -1,0 +1,28 @@
+{
+ "chunk_id": "c009",
+ "clause_id": "Subchapter F 1.3",
+ "rules": [
+  {
+   "metric": "SF-4A exemption condition",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 1.3.1",
+   "conditions": [
+    "exception applies when adjacent to SF-1, SF-2 or SF-3"
+   ],
+   "quote": "This Subchapter does not apply to a lot zoned as a single-family residence small lot (SF-4A) district unless the lot is adjacent to property zoned as a single-family residence standard lot (SF-1), single-family residence standard lot (SF-2) district, or family residence (SF-3) district."
+  },
+  {
+   "metric": "compliance route for listed uses",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 1.3.3",
+   "conditions": [
+    "use may comply with this subchapter or Article 10 Compatibility Standards"
+   ],
+   "quote": "A use listed in Subsections 1.2.2(I)\u2014(M) of Section 1.2 may comply with this subchapter or the requirements of Chapter 25-2, Article 10 (Compatibility Standards)."
+  }
+ ]
+}

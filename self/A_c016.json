@@ -1,0 +1,39 @@
+{
+ "chunk_id": "c016",
+ "clause_id": "Subchapter F 2.6",
+ "rules": [
+  {
+   "metric": "side setback plane",
+   "metric_key": "setback_plane",
+   "value": 15,
+   "unit": "feet",
+   "clause_id": "Subchapter F 2.6(A)",
+   "conditions": [
+    "45-degree inward slope from the side property line"
+   ],
+   "quote": "Side Setback Plane. Except as provided in subsection B. below, an inwardly sloping 45-degree angle side setback plane begins at a horizontal line 15 feet directly above the side property line. The 15-foot height of the horizontal line is established for 40-foot deep portions of the lot beginning at the building line and extending to the rear of the lot, except that the last portion at the rear of the lot may be less than 40 feet deep. See Figures 3 through 5."
+  },
+  {
+   "metric": "side setback plane portion depth",
+   "metric_key": "setback_plane",
+   "value": 40,
+   "unit": "feet",
+   "clause_id": "Subchapter F 2.6(A)",
+   "conditions": [
+    "portions measured from the building line to the rear"
+   ],
+   "quote": "Side Setback Plane. Except as provided in subsection B. below, an inwardly sloping 45-degree angle side setback plane begins at a horizontal line 15 feet directly above the side property line. The 15-foot height of the horizontal line is established for 40-foot deep portions of the lot beginning at the building line and extending to the rear of the lot, except that the last portion at the rear of the lot may be less than 40 feet deep. See Figures 3 through 5."
+  },
+  {
+   "metric": "rear setback plane",
+   "metric_key": "setback_plane",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 2.6(B)",
+   "conditions": [
+    "starts at the last side-plane elevation, slopes inward at 45 degrees"
+   ],
+   "quote": "Rear Setback Plane. Except as provided in subsection D., an inwardly sloping 45-degree angle rear setback plane begins at a horizontal line directly above the rear property line at the same elevation as the horizontal line for the last portion of the side setback plane established in paragraph A.3. See Figures 6 through 9."
+  }
+ ]
+}

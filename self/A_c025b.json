@@ -1,0 +1,218 @@
+{
+ "chunk_id": "c025b",
+ "source_chunk": "c025",
+ "clause_id": "25-1-21",
+ "pass": "A",
+ "instruction": "Pass A: zoning code analyst. Read the chunk top to bottom and record every definition that fixes a number or defines a quantity the dimensional standards are measured against.",
+ "rules": [
+  {
+   "rule_id": "DEF-PARKING-STRUCTURE",
+   "metric": "parking structure minimum off-street parking spaces",
+   "metric_key": "other",
+   "value": 5,
+   "unit": null,
+   "clause_id": "25-1-21(77)",
+   "conditions": [
+    "building includes five or more off-street parking spaces",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "PARKING STRUCTURE means a building that includes five or more off-street parking spaces together with driveways, maneuvering areas, and similar features."
+  },
+  {
+   "rule_id": "DEF-REAR-LOT-LINE",
+   "metric": "REAR LOT LINE",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-21(92)",
+   "conditions": [
+    "cross-reference: determined under 25-1-22 for irregular lots",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "REAR LOT LINE means the lot line that does not intersect the front lot line, or that is determined in accordance with Section 25-1-22 (Measurements)."
+  },
+  {
+   "rule_id": "DEF-REAR-YARD",
+   "metric": "REAR YARD",
+   "metric_key": "rear_yard",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-21(93)",
+   "conditions": [
+    "definition only; excludes any area located within the street side yard of a corner lot",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "REAR YARD means a yard extending the full width of a lot between the rear lot line and the rear setback line, excluding any area located within the street side yard of a corner lot."
+  },
+  {
+   "rule_id": "DEF-RESIDENTIAL-INFILL-SITE",
+   "metric": "residential infill project maximum site area (acres)",
+   "metric_key": "lot_area",
+   "value": 1.0,
+   "unit": null,
+   "clause_id": "25-1-21(97)",
+   "conditions": [
+    "site not exceeding 1.00 acre",
+    "consists of five to sixteen dwelling units, or a qualifying re-subdivision",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "RESIDENTIAL INFILL PROJECT means development of a site not exceeding 1.00 acre"
+  },
+  {
+   "rule_id": "DEF-RESIDENTIAL-INFILL-UNITS",
+   "metric": "residential infill project dwelling units",
+   "metric_key": "dwelling_units",
+   "value": 5,
+   "unit": "dwelling units",
+   "clause_id": "25-1-21(97)(a)",
+   "conditions": [
+    "range: five to sixteen dwelling units",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "five to sixteen dwelling units; or"
+  },
+  {
+   "rule_id": "DEF-SCREENED",
+   "metric": "screened feature minimum height",
+   "metric_key": "other",
+   "value": 6,
+   "unit": "feet",
+   "clause_id": "25-1-21(102)",
+   "conditions": [
+    "architectural or landscape feature is, or will grow to, at least six feet in height",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "SCREENED means hidden from the view of a person standing at ground level on an abutting site by an architectural or landscape feature that is, or will grow to, at least six feet in height."
+  },
+  {
+   "rule_id": "DEF-SECURE",
+   "metric": "secure storage distance from security guard station",
+   "metric_key": "other",
+   "value": 100,
+   "unit": "feet",
+   "clause_id": "25-1-21(103)",
+   "conditions": [
+    "dedicated locked room, fenced area with locked gate, or within 100 feet of a permanent security guard station",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "SECURE means either in a dedicated locked room, an area enclosed by a fence with a locked gate, and/or within 100 feet of a permanent security guard station."
+  },
+  {
+   "rule_id": "DEF-SETBACK-LINE",
+   "metric": "SETBACK LINE",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-21(104)",
+   "conditions": [
+    "definition only; line parallel to and measured from a corresponding lot line",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "SETBACK LINE means a line within a lot parallel to and measured from a corresponding lot line, forming the boundary of a yard and governing the placement of structures and uses on the lot."
+  },
+  {
+   "rule_id": "DEF-SIDE-LOT-LINE",
+   "metric": "side lot line minimum length",
+   "metric_key": "other",
+   "value": 25,
+   "unit": "feet",
+   "clause_id": "25-1-21(105)",
+   "conditions": [
+    "extends a minimum distance of 25 feet from the front lot line",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "SIDE LOT LINE means a lot line intersecting the front lot line and extending a minimum distance of 25 feet."
+  },
+  {
+   "rule_id": "DEF-SIDE-YARD",
+   "metric": "SIDE YARD and street side yard",
+   "metric_key": "street_side_yard",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-21(107)",
+   "conditions": [
+    "for a corner lot the street side yard extends from the front yard to the rear lot line",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "SIDE YARD means a yard extending the depth of a lot from the front yard to the rear lot line between the side lot line and the side setback line. For a corner lot, a street side yard is a yard that extends from the front yard to the rear lot line."
+  },
+  {
+   "rule_id": "DEF-SMALL-LOT",
+   "metric": "SMALL LOT maximum area",
+   "metric_key": "lot_area",
+   "value": 5750,
+   "unit": "square feet",
+   "clause_id": "25-1-21(110)",
+   "conditions": [
+    "less than 5,750 square feet",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "SMALL LOT means a lot with an area of less than 5,750 square feet."
+  },
+  {
+   "rule_id": "DEF-STANDARD-LOT",
+   "metric": "STANDARD LOT area range",
+   "metric_key": "lot_area",
+   "value": 5750,
+   "unit": "square feet",
+   "clause_id": "25-1-21(113)",
+   "conditions": [
+    "at least 5,750 square feet and less than 10,000 square feet",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "STANDARD LOT means a lot of at least 5,750 square feet and less than 10,000 square feet."
+  },
+  {
+   "rule_id": "DEF-STREET-YARD",
+   "metric": "STREET YARD",
+   "metric_key": "street_side_yard",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-21(115)",
+   "conditions": [
+    "yard adjacent to a street, determined on the basis of a street lot line",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "STREET YARD means a yard adjacent to a street and determined on the basis of a street lot line."
+  },
+  {
+   "rule_id": "DEF-STRUCTURAL-ALTERATION",
+   "metric": "structural alteration beam length threshold",
+   "metric_key": "other",
+   "value": 8,
+   "unit": "feet",
+   "clause_id": "25-1-21(116)",
+   "conditions": [
+    "includes load bearing walls, columns, girders, and beams over eight feet long",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "STRUCTURAL ALTERATION means a change in the supporting members of a building including load bearing walls, columns, girders, and beams over eight feet long."
+  },
+  {
+   "rule_id": "DEF-TINY-HOME",
+   "metric": "TINY HOME maximum floor area",
+   "metric_key": "unit_size",
+   "value": 400,
+   "unit": "square feet",
+   "clause_id": "25-1-21(123)",
+   "conditions": [
+    "400 square feet or less in floor area, excluding loft space",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "TINY HOME means a dwelling unit that is 400 square feet or less in floor area excluding loft space."
+  },
+  {
+   "rule_id": "DEF-YARD",
+   "metric": "YARD",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-21(137)",
+   "conditions": [
+    "definition only; open space on a lot adjoining a lot line",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "YARD means an open space on a lot adjoining a lot line."
+  }
+ ]
+}

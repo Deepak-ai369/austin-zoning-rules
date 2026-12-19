@@ -1,0 +1,28 @@
+{
+ "chunk_id": "c013",
+ "clause_id": "Subchapter F 2.3",
+ "rules": [
+  {
+   "metric": "minimum front yard setback",
+   "metric_key": "front_yard",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 2.3(A)",
+   "conditions": [
+    "lesser of the code minimum or the average under 2.3(B)"
+   ],
+   "quote": "Minimum Setback Required. The minimum front yard setback required for development subject to this Subchapter is the lesser of:"
+  },
+  {
+   "metric": "structures used in the front yard average",
+   "metric_key": "front_yard",
+   "value": 50,
+   "unit": "feet",
+   "clause_id": "Subchapter F 2.3(B)(2)(a)",
+   "conditions": [
+    "four closest principal structures on the same side of the block"
+   ],
+   "quote": "Except as provided in paragraph 3, average front yard setback is determined using the front yard setback of the four principal residential structures that are: (a) built within fifty feet of the front lot line; and (b) closest to, and on the same side of the block, as the property subject to the setback required by this section."
+  }
+ ]
+}

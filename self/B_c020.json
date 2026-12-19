@@ -1,0 +1,17 @@
+{
+ "chunk_id": "c020",
+ "clause_id": "Subchapter F 3.1",
+ "rules": [
+  {
+   "metric": "buildable area",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 3.1",
+   "conditions": [
+    "bounded by planes, setbacks and height limit"
+   ],
+   "quote": "In this Subchapter, BUILDABLE AREA means the area in which development subject to this Subchapter may occur, and which is defined by the side and rear setback planes required by this Subchapter, together with the area defined by the front, side, and rear yard setbacks and the maximum height limit."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "chunk_id": "c010",
+ "clause_id": "Subchapter F 1.4",
+ "rules": [
+  {
+   "metric": "supersession of the site development table",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 1.4.1(B)",
+   "conditions": [
+    "to the extent of conflict"
+   ],
+   "quote": "Section 25-2-492 (Site Development Regulations);"
+  },
+  {
+   "metric": "NP/NC/HD ordinances supersede",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 1.4.2(D)",
+   "conditions": [
+    "to the extent of conflict"
+   ],
+   "quote": "Neighborhood plan (NP) combining district;"
+  }
+ ]
+}

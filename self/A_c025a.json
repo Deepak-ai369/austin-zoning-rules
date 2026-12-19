@@ -1,0 +1,183 @@
+{
+ "chunk_id": "c025a",
+ "source_chunk": "c025",
+ "clause_id": "25-1-21",
+ "pass": "A",
+ "instruction": "Pass A: zoning code analyst. Read the chunk top to bottom and record every definition that fixes a number or defines a quantity the dimensional standards are measured against.",
+ "rules": [
+  {
+   "rule_id": "DEF-AMPHITHEATER",
+   "metric": "amphitheater assembly capacity (persons)",
+   "metric_key": "other",
+   "value": 50,
+   "unit": null,
+   "clause_id": "25-1-21(7)",
+   "conditions": [
+    "definition: outdoor or open-air structure designed and used for assembly of 50 or more people",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "AMPHITHEATER means an outdoor or open-air structure or manmade area specifically designed and used for assembly of 50 or more people and the viewing of an area capable of being used for entertainment and performances."
+  },
+  {
+   "rule_id": "DEF-BUILDING-COVERAGE",
+   "metric": "BUILDING COVERAGE",
+   "metric_key": "building_coverage",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-21(14)",
+   "conditions": [
+    "definition only; this provision sets no numeric limit",
+    "excludes ground level paving, landscaping, open recreational facilities, incidental projecting eaves, balconies, and similar features",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "BUILDING COVERAGE means the area of a lot covered by buildings or roofed areas, but excludes ground level paving, landscaping, open recreational facilities, incidental projecting eaves, balconies, and similar features."
+  },
+  {
+   "rule_id": "DEF-CORNER-LOT",
+   "metric": "corner lot intersection angle (degrees)",
+   "metric_key": "other",
+   "value": 135,
+   "unit": null,
+   "clause_id": "25-1-21(27)",
+   "conditions": [
+    "angle formed at the intersection of two streets or two segments of a curved street is not more than 135 degrees",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "CORNER LOT means a lot located at the intersection of two streets, or of two segments of a curved street, forming an angle of not more than 135 degrees."
+  },
+  {
+   "rule_id": "DEF-EFFICIENCY",
+   "metric": "efficiency dwelling unit maximum floor area",
+   "metric_key": "unit_size",
+   "value": 400,
+   "unit": "square feet",
+   "clause_id": "25-1-21(39)",
+   "conditions": [
+    "when used in reference to a dwelling unit",
+    "not more than 400 square feet of floor area, with no bedroom or sleeping area separate from the principal living area",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "EFFICIENCY, when used in reference to a dwelling unit, means a dwelling unit containing not more than 400 square feet of floor area, and not having a bedroom or sleeping area separate from the principal living area."
+  },
+  {
+   "rule_id": "DEF-ENCLOSED",
+   "metric": "enclosed open space maximum area",
+   "metric_key": "other",
+   "value": 100,
+   "unit": "square feet",
+   "clause_id": "25-1-21(40)",
+   "conditions": [
+    "an open space of less than 100 square feet counts as enclosed only if fully surrounded by a building or walls exceeding eight feet in height",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "ENCLOSED means a roofed or covered space fully surrounded by walls, including windows, doors, and similar openings or architectural features, or an open space of less than 100 square feet fully surrounded by a building or walls exceeding eight feet in height."
+  },
+  {
+   "rule_id": "DEF-FAR",
+   "metric": "FLOOR AREA RATIO",
+   "metric_key": "far",
+   "value": null,
+   "unit": "ratio",
+   "clause_id": "25-1-21(43)",
+   "conditions": [
+    "definition only; ratio of gross floor area to gross site area",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "FLOOR AREA RATIO means the ratio of gross floor area to gross site area."
+  },
+  {
+   "rule_id": "DEF-FRONT-YARD",
+   "metric": "FRONT YARD",
+   "metric_key": "front_yard",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-21(45)",
+   "conditions": [
+    "definition only; measured between the front lot line and the front setback line",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "FRONT YARD means a yard extending the full width of a lot between the front lot line and the front setback line."
+  },
+  {
+   "rule_id": "DEF-GROSS-FLOOR-AREA",
+   "metric": "GROSS FLOOR AREA",
+   "metric_key": "gfa",
+   "value": null,
+   "unit": "square feet",
+   "clause_id": "25-1-21(47)",
+   "conditions": [
+    "counts only floors with a clear height of more than six feet",
+    "includes loading docks; excludes atria airspace, parking facilities, driveways, enclosed loading berths and off-street maneuvering areas",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "GROSS FLOOR AREA means the total enclosed area of all floors in a building with a clear height of more than six feet, measured to the outside surface of the exterior walls. The term includes loading docks and excludes atria airspace, parking facilities, driveways, and enclosed loading berths and off-street maneuvering areas."
+  },
+  {
+   "rule_id": "DEF-HEIGHT",
+   "metric": "HEIGHT",
+   "metric_key": "height",
+   "value": null,
+   "unit": "feet",
+   "clause_id": "25-1-21(50)",
+   "conditions": [
+    "when used in reference to a building",
+    "measured from the average of the highest and lowest grades adjacent to the building to the roof point named for the roof type",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "HEIGHT, when used in reference to a building, means the vertical distance from the average of the highest and lowest grades adjacent to the building to: \n (a) \n for a flat roof, the highest point of the coping; \n (b) \n for a mansard roof, the deck line; \n (c) \n or a pitched or hip roof, the average height of the highest gable; or \n (d) \n for other roof styles, the highest point of the building."
+  },
+  {
+   "rule_id": "DEF-INTERIOR-YARD",
+   "metric": "INTERIOR YARD",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-21(58)",
+   "conditions": [
+    "a yard not adjacent to a street, determined on the basis of an interior lot line",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "INTERIOR YARD means a yard, not adjacent to a street, that is determined on the basis of an interior lot line."
+  },
+  {
+   "rule_id": "DEF-LARGE-LOT",
+   "metric": "LARGE LOT minimum area",
+   "metric_key": "lot_area",
+   "value": 10000,
+   "unit": "square feet",
+   "clause_id": "25-1-21(62)",
+   "conditions": [
+    "at least 10,000 square feet",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "LARGE LOT means a lot of at least 10,000 square feet."
+  },
+  {
+   "rule_id": "DEF-MAINTENANCE-EASEMENT",
+   "metric": "maintenance easement distance from common side lot line",
+   "metric_key": "other",
+   "value": 5,
+   "unit": "feet",
+   "clause_id": "25-1-21(67)",
+   "conditions": [
+    "when used in reference to a small lot",
+    "easement for maintenance of a dwelling within five feet of a common side lot line",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "MAINTENANCE EASEMENT, when used in reference to a small lot, means an easement granted by the owner of one lot to the owner of an adjoining lot for maintenance of a dwelling within five feet of a common side lot line."
+  },
+  {
+   "rule_id": "DEF-MIRRORED-GLASS",
+   "metric": "mirrored glass minimum reflectivity index",
+   "metric_key": "other",
+   "value": 20,
+   "unit": "percent",
+   "clause_id": "25-1-21(68)",
+   "conditions": [
+    "reflectivity index greater than 20 percent",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "MIRRORED GLASS means glass with a reflectivity index greater than 20 percent."
+  }
+ ]
+}

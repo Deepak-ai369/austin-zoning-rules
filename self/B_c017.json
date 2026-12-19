@@ -1,0 +1,28 @@
+{
+ "chunk_id": "c017",
+ "clause_id": "Subchapter F 2.7",
+ "rules": [
+  {
+   "metric": "unbroken side wall limit",
+   "metric_key": "other",
+   "value": 36,
+   "unit": "feet",
+   "clause_id": "Subchapter F 2.7.1",
+   "conditions": [
+    "requires articulation"
+   ],
+   "quote": "Except as provided in subsection 2.7.2, if a side wall of a building is more than 15 feet high and is an average distance of less than nine feet from an interior lot line, the sidewall may not extend in an unbroken plane for more than 36 feet along a side lot line without a sidewall articulation that meets the requirements of this section."
+  },
+  {
+   "metric": "articulation geometry",
+   "metric_key": "other",
+   "value": 4,
+   "unit": "feet",
+   "clause_id": "Subchapter F 2.7.1(A)(1)",
+   "conditions": [
+    "perpendicular, four feet deep, ten feet long"
+   ],
+   "quote": "be perpendicular to the side property line, at least four feet deep, and extend along the side property line for at least 10 feet, as shown in Figures 18 through 20;"
+  }
+ ]
+}

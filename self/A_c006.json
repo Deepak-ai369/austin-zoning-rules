@@ -1,0 +1,54 @@
+{
+ "chunk_id": "c006",
+ "clause_id": "25-2-513",
+ "rules": [
+  {
+   "metric": "projection into a required yard",
+   "metric_key": "projection",
+   "value": 2,
+   "unit": "feet",
+   "clause_id": "25-2-513(B)",
+   "conditions": [
+    "window sill, belt course, cornice, flue, chimney, eave, box window, cantilevered bay window",
+    "pass A"
+   ],
+   "quote": "A window sill, belt course, cornice, flue, chimney, eave, box window, or cantilevered bay window may project two feet into a required yard. The two foot limitation does not apply to a feature required for a passive energy design."
+  },
+  {
+   "metric": "projection into a required yard",
+   "metric_key": "projection",
+   "value": 3,
+   "unit": "feet",
+   "clause_id": "25-2-513(C)",
+   "conditions": [
+    "uncovered steps, porch or stoop not more than three feet above ground",
+    "pass A"
+   ],
+   "quote": "Uncovered steps or a porch or stoop that is not more than three feet above ground level may project three feet into a required yard."
+  },
+  {
+   "metric": "ramp encroachment into a side yard",
+   "metric_key": "projection",
+   "value": 3,
+   "unit": "feet",
+   "clause_id": "25-2-513(H)(3)(b)",
+   "conditions": [
+    "ramp for a person with a disability",
+    "pass A"
+   ],
+   "quote": "does not extend more than three feet into a side yard setback; and"
+  },
+  {
+   "metric": "ramp width",
+   "metric_key": "other",
+   "value": 48,
+   "unit": "inches",
+   "clause_id": "25-2-513(H)(2)(a)",
+   "conditions": [
+    "landing for turns may be up to 60 inches",
+    "pass A"
+   ],
+   "quote": "is no wider than 48 inches, except that any portion of a landing for the ramp required for turns may be no wider than 60 inches;"
+  }
+ ]
+}

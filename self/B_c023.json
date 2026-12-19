@@ -1,0 +1,17 @@
+{
+ "chunk_id": "c023",
+ "clause_id": "Subchapter F 3.4",
+ "rules": [
+  {
+   "metric": "height measurement by feet and stories",
+   "metric_key": "height",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 3.4.5",
+   "conditions": [
+    "both apply when both are prescribed"
+   ],
+   "quote": "A maximum height is limited by both number of feet and number of stories if both measurements are prescribed, regardless of whether the measurements are conjoined with \"or\" or \"and.\""
+  }
+ ]
+}

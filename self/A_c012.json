@@ -1,0 +1,28 @@
+{
+ "chunk_id": "c012",
+ "clause_id": "Subchapter F 2.2",
+ "rules": [
+  {
+   "metric": "maximum building height",
+   "metric_key": "height",
+   "value": 32,
+   "unit": "feet",
+   "clause_id": "Subchapter F 2.2(A)",
+   "conditions": [
+    "outside the 100-year floodplain"
+   ],
+   "quote": "32 feet for development located outside the 100-year floodplain; and"
+  },
+  {
+   "metric": "maximum building height",
+   "metric_key": "height",
+   "value": 35,
+   "unit": "feet",
+   "clause_id": "Subchapter F 2.2(B)",
+   "conditions": [
+    "in the 100-year floodplain"
+   ],
+   "quote": "35 feet for development located in the 100-year floodplain."
+  }
+ ]
+}

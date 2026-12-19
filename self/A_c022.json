@@ -1,0 +1,72 @@
+{
+ "chunk_id": "c022",
+ "clause_id": "Subchapter F 3.3",
+ "rules": [
+  {
+   "metric": "gross floor area parking exclusion",
+   "metric_key": "gfa",
+   "value": 450,
+   "unit": "square feet",
+   "clause_id": "Subchapter F 3.3.2(A)",
+   "conditions": [
+    "one 450 sq ft exemption per site"
+   ],
+   "quote": "Up to 450 square feet of:"
+  },
+  {
+   "metric": "gross floor area accessible parking exclusion",
+   "metric_key": "gfa",
+   "value": 200,
+   "unit": "square feet",
+   "clause_id": "Subchapter F 3.3.2(B)",
+   "conditions": [
+    "attached parking used for accessible spaces"
+   ],
+   "quote": "Up to 200 square feet of:"
+  },
+  {
+   "metric": "detached rear parking separation",
+   "metric_key": "gfa",
+   "value": 10,
+   "unit": "feet",
+   "clause_id": "Subchapter F 3.3.2(A)(1)",
+   "conditions": [
+    "detached rear parking area"
+   ],
+   "quote": "A detached rear parking area that is separated from the principal structure by not less than 10 feet;"
+  },
+  {
+   "metric": "breezeway walkway width",
+   "metric_key": "other",
+   "value": 6,
+   "unit": "feet",
+   "clause_id": "Subchapter F 3.3.2(A)(2)(b)",
+   "conditions": [
+    "covered breezeway completely open on all sides"
+   ],
+   "quote": "attached by a covered breezeway that is completely open on all sides, with a walkway not exceeding 6 feet in width and a roof not exceeding 8 feet in width; or"
+  },
+  {
+   "metric": "breezeway roof width",
+   "metric_key": "other",
+   "value": 8,
+   "unit": "feet",
+   "clause_id": "Subchapter F 3.3.2(A)(2)(b)",
+   "conditions": [
+    "covered breezeway"
+   ],
+   "quote": "attached by a covered breezeway that is completely open on all sides, with a walkway not exceeding 6 feet in width and a roof not exceeding 8 feet in width; or"
+  },
+  {
+   "metric": "gross floor area double count",
+   "metric_key": "gfa",
+   "value": 15,
+   "unit": "feet",
+   "clause_id": "Subchapter F 3.3.5",
+   "conditions": [
+    "ceiling height greater than 15 feet"
+   ],
+   "quote": "An area with a ceiling height greater than 15 feet is counted twice."
+  }
+ ]
+}

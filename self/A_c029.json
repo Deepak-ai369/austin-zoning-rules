@@ -1,0 +1,33 @@
+{
+ "chunk_id": "c029",
+ "source_chunk": "c029",
+ "clause_id": "25-2-57",
+ "pass": "A",
+ "instruction": "Pass A: zoning code analyst. Read the chunk top to bottom and record every provision that fixes a number or defines a quantity the standards are measured against.",
+ "rules": [
+  {
+   "rule_id": "SF3-DESIG-LOT-MIN",
+   "metric": "minimum lot area for SF-3 designation",
+   "metric_key": "lot_area",
+   "value": 5750,
+   "unit": "square feet",
+   "clause_id": "25-2-57",
+   "conditions": [
+    "designation for a moderate density single-family residential use and a duplex use"
+   ],
+   "quote": "Family residence (SF-3) district is the designation for a moderate density single-family residential use and a duplex use on a lot that is a minimum of 5,750 square feet."
+  },
+  {
+   "rule_id": "SF3-DESIG-NEW-DEVELOPMENT",
+   "metric": "minimum lot area for new SF-3 family housing development",
+   "metric_key": "lot_area",
+   "value": 5750,
+   "unit": "square feet",
+   "clause_id": "25-2-57",
+   "conditions": [
+    "new development of family housing"
+   ],
+   "quote": "new development of family housing on lots that are 5,750 square feet or more."
+  }
+ ]
+}

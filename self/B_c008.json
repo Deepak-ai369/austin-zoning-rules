@@ -1,0 +1,17 @@
+{
+ "chunk_id": "c008",
+ "clause_id": "Subchapter F 1.2",
+ "rules": [
+  {
+   "metric": "Subchapter F applicability",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 1.2",
+   "conditions": [
+    "applies only to property in 1.2.1 area used for a 1.2.2 use"
+   ],
+   "quote": "Except as provided in Section 1.3, this Subchapter applies to property that is:"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "chunk_id": "c027",
+ "source_chunk": "c027",
+ "clause_id": "25-1-23",
+ "pass": "A",
+ "instruction": "Pass A: zoning code analyst. Read the chunk top to bottom and record every provision that fixes a number or defines a quantity the standards are measured against.",
+ "rules": [
+  {
+   "rule_id": "DEF-IMPERVIOUS-COVER",
+   "metric": "IMPERVIOUS COVER",
+   "metric_key": "impervious_cover",
+   "value": null,
+   "unit": "percent",
+   "clause_id": "25-1-23(A)",
+   "conditions": [
+    "definition only; this provision sets no numeric limit",
+    "total area of any surface that prevents the infiltration of water into the ground, such as roads, parking areas, concrete, and buildings"
+   ],
+   "quote": "Except as otherwise provided in this section, impervious cover means the total area of any surface that prevents the infiltration of water into the ground, such as roads, parking areas, concrete, and buildings."
+  },
+  {
+   "rule_id": "MEAS-IMPERVIOUS-COVER-CALC",
+   "metric": "impervious cover calculation method",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-23(B)",
+   "conditions": [
+    "cross-reference: Environmental Criteria Manual and 25-8-63"
+   ],
+   "quote": "Impervious cover shall be calculated in accordance with the Environmental Criteria Manual and Section 25-8-63 (Impervious Cover Calculations)."
+  }
+ ]
+}

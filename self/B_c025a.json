@@ -1,0 +1,300 @@
+{
+ "chunk_id": "c025a",
+ "source_chunk": "c025",
+ "clause_id": "25-1-21",
+ "pass": "B",
+ "instruction": "Pass B: code reviewer audit, read bottom-up. For each provision that defines or bounds a quantity a parcel evaluator must apply, record it and classify it as a definition, a measurement rule, or a cross-reference.",
+ "rules": [
+  {
+   "rule_id": "DEF-MIRRORED-GLASS",
+   "metric": "mirrored glass minimum reflectivity index",
+   "metric_key": "other",
+   "value": 20,
+   "unit": "percent",
+   "clause_id": "25-1-21(68)",
+   "conditions": [
+    "reflectivity index greater than 20 percent",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "MIRRORED GLASS means glass with a reflectivity index greater than 20 percent."
+  },
+  {
+   "rule_id": "DEF-MAINTENANCE-EASEMENT",
+   "metric": "maintenance easement distance from common side lot line",
+   "metric_key": "other",
+   "value": 5,
+   "unit": "feet",
+   "clause_id": "25-1-21(67)",
+   "conditions": [
+    "when used in reference to a small lot",
+    "easement for maintenance of a dwelling within five feet of a common side lot line",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "MAINTENANCE EASEMENT, when used in reference to a small lot, means an easement granted by the owner of one lot to the owner of an adjoining lot for maintenance of a dwelling within five feet of a common side lot line."
+  },
+  {
+   "rule_id": "DEF-LOT",
+   "metric": "LOT",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-21(65)",
+   "conditions": [
+    "definition only; a platted parcel or a parcel established under zoning or subdivision regulations",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "LOT means: \n (a) \n a parcel of real property with a unique designation shown on a plat, record of survey, parcel map, or subdivision map recorded in the office of the County Clerk; or \n (b) \n a parcel of real property established under zoning or subdivision regulations."
+  },
+  {
+   "rule_id": "DEF-LARGE-LOT",
+   "metric": "LARGE LOT minimum area",
+   "metric_key": "lot_area",
+   "value": 10000,
+   "unit": "square feet",
+   "clause_id": "25-1-21(62)",
+   "conditions": [
+    "at least 10,000 square feet",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "LARGE LOT means a lot of at least 10,000 square feet."
+  },
+  {
+   "rule_id": "DEF-INTERIOR-YARD",
+   "metric": "INTERIOR YARD",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-21(58)",
+   "conditions": [
+    "a yard not adjacent to a street, determined on the basis of an interior lot line",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "INTERIOR YARD means a yard, not adjacent to a street, that is determined on the basis of an interior lot line."
+  },
+  {
+   "rule_id": "DEF-INTERIOR-LOT-LINE",
+   "metric": "INTERIOR LOT LINE",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-21(57)",
+   "conditions": [
+    "measurement rule: a lot line that does not abut a street",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "INTERIOR LOT LINE means a lot line not abutting a street."
+  },
+  {
+   "rule_id": "DEF-INTERIOR-LOT",
+   "metric": "INTERIOR LOT",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-21(56)",
+   "conditions": [
+    "definition only; any lot other than a corner lot",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "INTERIOR LOT means a lot other than a corner lot."
+  },
+  {
+   "rule_id": "DEF-HEIGHT",
+   "metric": "HEIGHT",
+   "metric_key": "height",
+   "value": null,
+   "unit": "feet",
+   "clause_id": "25-1-21(50)",
+   "conditions": [
+    "when used in reference to a building",
+    "measured from the average of the highest and lowest grades adjacent to the building to the roof point named for the roof type",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "HEIGHT, when used in reference to a building, means the vertical distance from the average of the highest and lowest grades adjacent to the building to: \n (a) \n for a flat roof, the highest point of the coping; \n (b) \n for a mansard roof, the deck line; \n (c) \n or a pitched or hip roof, the average height of the highest gable; or \n (d) \n for other roof styles, the highest point of the building."
+  },
+  {
+   "rule_id": "DEF-GROSS-SITE-AREA",
+   "metric": "GROSS SITE AREA",
+   "metric_key": "other",
+   "value": null,
+   "unit": "square feet",
+   "clause_id": "25-1-21(48)",
+   "conditions": [
+    "measurement rule: gross site area is the total site area",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "GROSS SITE AREA means the total site area."
+  },
+  {
+   "rule_id": "DEF-GROSS-FLOOR-AREA",
+   "metric": "GROSS FLOOR AREA",
+   "metric_key": "gfa",
+   "value": null,
+   "unit": "square feet",
+   "clause_id": "25-1-21(47)",
+   "conditions": [
+    "counts only floors with a clear height of more than six feet",
+    "includes loading docks; excludes atria airspace, parking facilities, driveways, enclosed loading berths and off-street maneuvering areas",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "GROSS FLOOR AREA means the total enclosed area of all floors in a building with a clear height of more than six feet, measured to the outside surface of the exterior walls. The term includes loading docks and excludes atria airspace, parking facilities, driveways, and enclosed loading berths and off-street maneuvering areas."
+  },
+  {
+   "rule_id": "DEF-FRONT-YARD",
+   "metric": "FRONT YARD",
+   "metric_key": "front_yard",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-21(45)",
+   "conditions": [
+    "definition only; measured between the front lot line and the front setback line",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "FRONT YARD means a yard extending the full width of a lot between the front lot line and the front setback line."
+  },
+  {
+   "rule_id": "DEF-FRONT-LOT-LINE",
+   "metric": "FRONT LOT LINE",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-21(44)",
+   "conditions": [
+    "differs by lot type: interior, corner, through, and flag lots",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "FRONT LOT LINE means: \n (a) \n for an interior lot, the lot line abutting the street; \n (b) \n for a corner lot, the lot line designated as the front lot line by a subdivision or parcel map, or, if none, the shorter lot line abutting a street; \n (c) \n for a through lot, the lot line abutting the street that provides the primary access to the lot; and \n (d) \n for a flag lot, the lot line designated as the front lot line by a subdivision or parcel map, or if none, the line determined by the building official to be the front lot line."
+  },
+  {
+   "rule_id": "DEF-FAR",
+   "metric": "FLOOR AREA RATIO",
+   "metric_key": "far",
+   "value": null,
+   "unit": "ratio",
+   "clause_id": "25-1-21(43)",
+   "conditions": [
+    "definition only; ratio of gross floor area to gross site area",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "FLOOR AREA RATIO means the ratio of gross floor area to gross site area."
+  },
+  {
+   "rule_id": "DEF-FLAG-LOT",
+   "metric": "FLAG LOT",
+   "metric_key": "lot_width",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-21(42)",
+   "conditions": [
+    "access strip does not comply with the minimum lot width requirements of this chapter",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "FLAG LOT means a lot that abuts a street by means of a strip of land that does not comply with the requirements of this chapter for minimum lot width."
+  },
+  {
+   "rule_id": "DEF-ENCLOSED",
+   "metric": "enclosed open space maximum area",
+   "metric_key": "other",
+   "value": 100,
+   "unit": "square feet",
+   "clause_id": "25-1-21(40)",
+   "conditions": [
+    "an open space of less than 100 square feet counts as enclosed only if fully surrounded by a building or walls exceeding eight feet in height",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "ENCLOSED means a roofed or covered space fully surrounded by walls, including windows, doors, and similar openings or architectural features, or an open space of less than 100 square feet fully surrounded by a building or walls exceeding eight feet in height."
+  },
+  {
+   "rule_id": "DEF-EFFICIENCY",
+   "metric": "efficiency dwelling unit maximum floor area",
+   "metric_key": "unit_size",
+   "value": 400,
+   "unit": "square feet",
+   "clause_id": "25-1-21(39)",
+   "conditions": [
+    "when used in reference to a dwelling unit",
+    "not more than 400 square feet of floor area, with no bedroom or sleeping area separate from the principal living area",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "EFFICIENCY, when used in reference to a dwelling unit, means a dwelling unit containing not more than 400 square feet of floor area, and not having a bedroom or sleeping area separate from the principal living area."
+  },
+  {
+   "rule_id": "DEF-DOMINANT-SIDE-YARD",
+   "metric": "DOMINANT SIDE YARD",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-21(32)",
+   "conditions": [
+    "when used in reference to a small lot",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "DOMINANT SIDE YARD, when used in reference to a small lot, means the side yard having the larger width."
+  },
+  {
+   "rule_id": "DEF-CORNER-LOT",
+   "metric": "corner lot intersection angle (degrees)",
+   "metric_key": "other",
+   "value": 135,
+   "unit": null,
+   "clause_id": "25-1-21(27)",
+   "conditions": [
+    "angle formed at the intersection of two streets or two segments of a curved street is not more than 135 degrees",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "CORNER LOT means a lot located at the intersection of two streets, or of two segments of a curved street, forming an angle of not more than 135 degrees."
+  },
+  {
+   "rule_id": "DEF-COMMON-SIDE-LOT-LINE",
+   "metric": "COMMON SIDE LOT LINE",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-21(22)",
+   "conditions": [
+    "definition only",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "COMMON SIDE LOT LINE means a side lot line between two or more lots."
+  },
+  {
+   "rule_id": "DEF-BUILDING-LINE",
+   "metric": "BUILDING LINE",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-21(15)",
+   "conditions": [
+    "a line beyond which a building must be set back from the street line",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "BUILDING LINE means a line beyond which a building must be set back from the street line."
+  },
+  {
+   "rule_id": "DEF-BUILDING-COVERAGE",
+   "metric": "BUILDING COVERAGE",
+   "metric_key": "building_coverage",
+   "value": null,
+   "unit": null,
+   "clause_id": "25-1-21(14)",
+   "conditions": [
+    "definition only; this provision sets no numeric limit",
+    "excludes ground level paving, landscaping, open recreational facilities, incidental projecting eaves, balconies, and similar features",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "BUILDING COVERAGE means the area of a lot covered by buildings or roofed areas, but excludes ground level paving, landscaping, open recreational facilities, incidental projecting eaves, balconies, and similar features."
+  },
+  {
+   "rule_id": "DEF-AMPHITHEATER",
+   "metric": "amphitheater assembly capacity (persons)",
+   "metric_key": "other",
+   "value": 50,
+   "unit": null,
+   "clause_id": "25-1-21(7)",
+   "conditions": [
+    "definition: outdoor or open-air structure designed and used for assembly of 50 or more people",
+    "default definition under 25-1-21; applies unless a different definition is expressly provided in this title"
+   ],
+   "quote": "AMPHITHEATER means an outdoor or open-air structure or manmade area specifically designed and used for assembly of 50 or more people and the viewing of an area capable of being used for entertainment and performances."
+  }
+ ]
+}

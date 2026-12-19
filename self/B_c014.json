@@ -1,0 +1,17 @@
+{
+ "chunk_id": "c014",
+ "clause_id": "Subchapter F 2.4",
+ "rules": [
+  {
+   "metric": "minimum rear yard setback (principal structure)",
+   "metric_key": "rear_yard",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 2.4",
+   "conditions": [
+    "complies with the other provisions of the Code"
+   ],
+   "quote": "The principal structure shall comply with the rear yard setback prescribed by other provisions of this Code. All other structures shall comply with the rear yard setback provisions of this Code, but the minimum rear yard setback of a second dwelling unit may be reduced to five feet if the rear lot line is adjacent to an alley. See Figure 2."
+  }
+ ]
+}

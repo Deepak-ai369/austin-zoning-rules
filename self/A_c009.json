@@ -1,0 +1,39 @@
+{
+ "chunk_id": "c009",
+ "clause_id": "Subchapter F 1.3",
+ "rules": [
+  {
+   "metric": "SF-4A exemption",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 1.3.1",
+   "conditions": [
+    "unless adjacent to SF-1, SF-2 or SF-3"
+   ],
+   "quote": "This Subchapter does not apply to a lot zoned as a single-family residence small lot (SF-4A) district unless the lot is adjacent to property zoned as a single-family residence standard lot (SF-1), single-family residence standard lot (SF-2) district, or family residence (SF-3) district."
+  },
+  {
+   "metric": "Mueller PUD exemption",
+   "metric_key": "other",
+   "value": 698.7,
+   "unit": "acres",
+   "clause_id": "Subchapter F 1.3.2",
+   "conditions": [
+    "Mueller Planned Unit Development"
+   ],
+   "quote": "This Subchapter does not apply to the approximately 698.7 acres of land known as the Mueller Planned Unit Development, which was zoned as a planned unit development (PUD) district by Ordinance Number 040826-61."
+  },
+  {
+   "metric": "downtown districts exemption",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 1.3.4",
+   "conditions": [
+    "DMU, CBD, ERC or TOD"
+   ],
+   "quote": "This Subchapter does not apply to a property zoned Downtown mixed use (DMU) district, Central business district (CBD), East Riverside Corridor (ERC) district, or transit oriented development (TOD) district."
+  }
+ ]
+}

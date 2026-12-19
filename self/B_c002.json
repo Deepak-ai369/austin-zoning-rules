@@ -1,0 +1,54 @@
+{
+ "chunk_id": "c002",
+ "clause_id": "25-2-555",
+ "rules": [
+  {
+   "metric": "site area per dwelling unit",
+   "metric_key": "lot_area",
+   "value": 6225,
+   "unit": "square feet",
+   "clause_id": "25-2-555(C)(3)",
+   "conditions": [
+    "retirement housing (small site) use",
+    "pass B"
+   ],
+   "quote": "at least 6,225 square feet of site area is required for each dwelling unit; and"
+  },
+  {
+   "metric": "maximum dwelling units",
+   "metric_key": "dwelling_units",
+   "value": 122,
+   "unit": "dwelling units",
+   "clause_id": "25-2-555(C)(2)",
+   "conditions": [
+    "retirement housing (small site) use",
+    "pass B"
+   ],
+   "quote": "a site may be developed with not more than 122 dwelling units;"
+  },
+  {
+   "metric": "minimum site area",
+   "metric_key": "lot_area",
+   "value": 18675,
+   "unit": "square feet",
+   "clause_id": "25-2-555(C)",
+   "conditions": [
+    "retirement housing (small site) use",
+    "pass B"
+   ],
+   "quote": "the minimum site area is 18,675 square feet;"
+  },
+  {
+   "metric": "rear yard setback",
+   "metric_key": "rear_yard",
+   "value": 5,
+   "unit": "feet",
+   "clause_id": "25-2-555(B)",
+   "conditions": [
+    "accessory building not more than one story or 15 feet in height",
+    "pass B"
+   ],
+   "quote": "The rear yard setback is five feet for an accessory building that is not more than one story or 15 feet in height."
+  }
+ ]
+}

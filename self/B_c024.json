@@ -1,0 +1,17 @@
+{
+ "chunk_id": "c024",
+ "clause_id": "Subchapter F 3.5",
+ "rules": [
+  {
+   "metric": "natural grade for pre-2006 sites",
+   "metric_key": "other",
+   "value": null,
+   "unit": null,
+   "clause_id": "Subchapter F 3.5.1(B)",
+   "conditions": [
+    "grade legally modified before October 1, 2006"
+   ],
+   "quote": "For a site with a grade that was legally modified before October 1, 2006, the grade that existed on October 1, 2006."
+  }
+ ]
+}
