@@ -1,0 +1,32 @@
+{
+ "core": {
+  "A": {
+   "correct": 32,
+   "gold": 39
+  },
+  "B": {
+   "correct": 31,
+   "gold": 39
+  }
+ },
+ "subf": {
+  "A": {
+   "correct": 7,
+   "gold": 7
+  },
+  "B": {
+   "correct": 1,
+   "gold": 7
+  }
+ },
+ "defs": {
+  "A": {
+   "correct": 2,
+   "gold": 2
+  },
+  "B": {
+   "correct": 2,
+   "gold": 2
+  }
+ }
+}

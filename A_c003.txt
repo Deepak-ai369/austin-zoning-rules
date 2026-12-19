@@ -1,0 +1,109 @@
+You are a zoning code analyst. Read the code chunk below and extract every requirement that fixes a number (a minimum, a maximum, a ratio, a percentage, a count). Work through the text from top to bottom.
+
+Return JSON only, no markdown fence, no commentary, matching this shape:
+{
+ "chunk_id": "string",
+ "clause_id": "string",
+ "rules": [
+  {
+   "metric": "string, the code's own label for the metric",
+   "metric_key": "one of front_yard, street_side_yard, interior_side_yard, rear_yard, height, building_coverage, impervious_cover, far, lot_area, lot_width, dwelling_units, unit_size, gfa, entrances, projection, setback_plane, other",
+   "value": "number or null",
+   "unit": "feet | percent | ratio | square feet | dwelling units | entrances | null",
+   "clause_id": "string, e.g. 25-2-773(B)(2)",
+   "conditions": [
+    "strings; empty if unconditional"
+   ],
+   "quote": "verbatim substring of the chunk text"
+  }
+ ]
+}
+
+Rules: every rule needs a quote copied character for character from the chunk text; if you cannot copy an exact span, leave the rule out. A dash or an empty table cell is null, never 0. Keep exceptions as separate rule records with their condition. metric_key must be one of the allowed values.
+
+CHUNK c003 (clause 25-2-773)
+Breadcrumb: Austin Land Development Code > Title 25 Land Development > Chapter 25-2 Zoning > Subchapter C. Use and Development Regulations > Article 4. Additional Requirements for Certain Uses > Division 1. Residential Uses > § 25-2-773 - DUPLEX, TWO-UNIT, AND THREE-UNIT RESIDENTIAL USES
+-----
+(A) 
+ To the extent of conflict, this section supersedes the base zoning district regulations. 
+ (B) 
+ For a duplex, two-unit, and three-unit residential use: 
+ (1) 
+ minimum lot area is 5,750 square feet; 
+ (2) 
+ minimum front yard setback is 15 feet; 
+ (3) 
+ minimum rear yard setback is: 
+ (a) 
+ the base zoning district minimum rear yard setback; or 
+ (b) 
+ five feet when the lot is adjacent to: 
+ an alley; or 
+ (ii) 
+ another lot with a use that is permitted in a multifamily base zoning district or less restrictive base zoning district; 
+ (4) 
+ minimum street-side yard setback for a lot located on a corner and: 
+ on a Level 1 street is the greater of five feet from the property line or 10 feet from curb, or in the absence of curbs, from the edge of the pavement; or 
+ on a Level 2, Level 3, or Level 4 street is 10 feet from the property line; 
+ (5) 
+ minimum number of street-facing entrances is one; 
+ (6) 
+ maximum building coverage is 40 percent; and 
+ (7) 
+ maximum impervious cover is 45 percent. 
+ Design Standards Applicable to Duplex, Two-Unit, and Three-Unit Residential Use. 
+ (1) 
+ Porches. 
+ A porch that is open on three sides may project into the front yard and include a roof. 
+ (b) 
+ A porch that projects into the front yard must be at least 15 feet from the front lot line. 
+ (c) 
+ A porch roof or overhang must be at least 13 feet from the front lot line. 
+ (2) 
+ Impervious Cover and Parking Placement. 
+ Impervious cover in a front yard may not exceed 40 percent. 
+ The director may waive front yard impervious cover limitations if the director determines backing a motor vehicle onto the adjacent roadway is unsafe and that a circular driveway or turnaround in the front yard is required. 
+ Not more than four parking spaces may be located in the front street yard, or for a corner lot, not more than four parking spaces may be located in the front street yard and side street yard combined. 
+ Garage Placement. 
+ In this subdivision, 
+ BUILDING FACADE means the front-facing exterior wall or walls of the first floor of the residential structure closest to the primary street, and the term excludes the building façade of the portion of that structure designed or used as a parking structure. Projections from front-facing exterior walls, including but not limited to eaves, chimneys, porches, stoops, box or bay windows, and other similar features as determined by the building official, are not considered part of the building façade. 
+ PARKING STRUCTURE means an attached or detached garage or carport. 
+ A parking structure may not be closer to the front lot line than the front-most exterior wall of the first floor of the building façade. 
+ If a parking structure with an entrance that faces a front yard abutting public right-of-way is less than 20 feet behind the building façade, the width of the parking structure may not exceed the width of the building façade as measured parallel to the front lot line. 
+ Reserved. 
+ This subsection applies to the area established in Subsection 1.2.1 of Chapter 252, Subchapter F (Residential Design and Compatibility Standards). 
+ In this subsection, 
+ EXISTING DWELLING UNIT means a dwelling unit that is: 
+ legally permitted and occupied before December 7, 2023; or 
+ described in an application for a residential permit that was submitted on or before December 7, 2023. 
+ GROSS FLOOR AREA means the total enclosed area of all floors in a building with a clear height of more than six feet, measured to the outside surface of the exterior walls, except as provided in this subsection. 
+ Gross Floor Area Exclusions. 
+ For a property that includes an existing dwelling unit that was constructed on or before December 31, 1960, the property owner may exclude the preserved square footage from the gross floor area if the requirements in Subsection (F) are met. 
+ For a property that includes an existing dwelling unit that was constructed on or after January 1, 1961, and is at least 20 years old, the property owner may exclude the preserved square footage from the gross floor area if the requirements in Subsection (F) are met. 
+ (3) 
+ Floor-to-area ratio for a duplex or two-unit residential use. 
+ The maximum floor-to-area ratio for the site is the greater of 0.55 or 3,200 square feet. 
+ Except for an existing dwelling unit, a dwelling unit may not exceed the greater of 0.4 or 2,300 square feet. 
+ Floor-to-area ratio for three-unit residential use. 
+ The maximum floor-to-area ratio for the site is the greater of 0.65 or 4,350 square feet. 
+ Except for an existing dwelling unit, a dwelling unit may not exceed the greater of 0.4 or 2,300 square feet. 
+ Except for two existing dwelling units. 
+ two dwelling units may not exceed the greater of 0.55 or 3,200 square feet if an existing unit on the site is not preserved; or 
+ two dwelling units may not exceed the greater of 0.65 or 4,350 square feet if an existing unit on the site is preserved under Subsection (F). 
+ Preserving Existing Dwelling Units. This subsection applies to an applicant who chooses to preserve an existing dwelling unit and wants the preserved square footage excluded from gross floor area as described in Subsection (E). 
+ General. 
+ In order to exclude the preserved square footage from the gross floor area, an applicant must comply with the requirements in this subsection and the rules adopted by the building official. 
+ An applicant must submit a request on a form approved by the building official and include all of the information required by the building official. 
+ The building official may adopt requirements for administering and enforcing this subsection. Because this program includes preserving existing dwelling units, the building official's requirements should incorporate the historic preservation officer's feedback as needed. 
+ If the existing dwelling unit was constructed on or before December 31, 1960, the following applies: 
+ The property owner must preserve at least 50 percent of the existing dwelling unit and 100 percent of the street-facing façade. 
+ The property owner must limit alterations and remodels to the existing dwelling unit as described in this paragraph. 
+ For a structure with a side-gabled, cross-gabled, hipped, or pyramidal roof form, the property owner must limit remodeling and alterations to the area behind the existing dwelling unit's roof ridgeline or peak. 
+ For a structure with a front-gabled, shed roof or flat roof form, the property owner must limit remodeling and alterations to the lesser of 15 feet from the front façade of the existing dwelling unit or one-half of the width of the front wall of the existing dwelling unit. 
+ If the development requires a 15-foot clearance on the side of the existing dwelling unit to build other allowable dwelling units, an existing or converted carport or garage may be altered or removed to provide the clearance. 
+ If the property is designated as a historic landmark or located within a historic district, the Historic Design Standards or applicable design standards apply and control over this subsection. 
+ (3) 
+ If the existing dwelling unit was constructed on or after January 1, 1961, and is at least 20 years old, the property owner must preserve at least 50 percent of the existing dwelling unit. 
+ Source: Section 13-2-254; Ord. 990225-70; Ord. 000309-39; Ord. 030605-49; Ord. 031120-44; Ord. 031211-11; Ord. 20060216-043; Ord. 20060309-058; Ord. 20060622-022; Ord. 20060928-022; Ord. 20080618-093; Ord. No. 20231102-028, Pt. 12, 11-13-23; Ord. No. 20231207-001, Pt. 8, 12-18-23; Ord. No. 20250227-039, Pt. 2, 10-1-25; Ord. No. 20250424-073, Pt. 1, 5-5-25.
+-----
+JSON:

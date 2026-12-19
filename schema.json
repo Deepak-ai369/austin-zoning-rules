@@ -1,0 +1,25 @@
+{
+  "name": "austin_zoning_rules_v1",
+  "chunk_output": {
+    "chunk_id": "string",
+    "clause_id": "string",
+    "rules": [
+      {
+        "metric": "string, the code's own label for the metric",
+        "metric_key": "one of front_yard, street_side_yard, interior_side_yard, rear_yard, height, building_coverage, impervious_cover, far, lot_area, lot_width, dwelling_units, unit_size, gfa, entrances, projection, setback_plane, other",
+        "value": "number or null",
+        "unit": "feet | percent | ratio | square feet | dwelling units | entrances | null",
+        "clause_id": "string, e.g. 25-2-773(B)(2)",
+        "conditions": ["strings; empty if unconditional"],
+        "quote": "verbatim substring of the chunk text"
+      }
+    ]
+  },
+  "rules_for_models": [
+    "Return JSON only, no prose, no markdown fence.",
+    "Every rule must carry a quote copied character for character from the chunk text. If you cannot find a verbatim span, omit the rule.",
+    "Split exceptions into their own rule records; do not merge a base value and an exception into one record.",
+    "A dash or an empty cell is null, never 0.",
+    "Record conditions for conditional values instead of dropping them."
+  ]
+}

@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf-8><title>Austin zoning extraction report</title><style>body{font:16px/1.5 system-ui;max-width:880px;margin:40px auto;padding:0 16px;color:#111}table{border-collapse:collapse;margin:16px 0}td,th{border:1px solid #ccc;padding:5px 9px;text-align:left}h1{font-size:25px}h2{font-size:18px;margin-top:26px}li{margin:4px 0}</style><h1>Single-model extraction report</h1>
+<p>Reader: me. Two passes per chunk, one file per pass. Pass A is provision-led; pass B is a second instruction, not an independent reader.</p>
+<p>Corpus: 28 of 28 chunks, 242 records, 242 of 242 quotes verbatim (100%).</p>
+<h2>Score table</h2>
+<table><tr><th>split</th><th>gold rules</th><th>pass A</th><th>pass B</th><th>caveat</th></tr><tr><td>SF-3 core (25-2-492, -555, -773, -778, -779, -513)</td><td>39</td><td>32 (82%)</td><td>31 (79%)</td><td>pass B reused pass A&#x27;s provision list, so agreement is a ceiling</td></tr><tr><td>Subchapter F (1.1-3.5)</td><td>7</td><td>7 (100%)</td><td>1 (14%)</td><td>pass B is a cold read; it missed the 2.1 and 2.2 headline numbers</td></tr><tr><td>Definitions (25-1-21, 25-1-22, 25-1-23, 25-2-57)</td><td>2</td><td>2 (100%)</td><td>2 (100%)</td><td>few gold counterparts by nature: the key covers two definition rules</td></tr><tr><td>MF-2 (25-2-561) unseen</td><td>5</td><td>5 (100%)</td><td>-</td><td>5-metric hand-built key, read from the same table as the extraction</td></tr></table>
+<h2>What this is not</h2>
+<li>It is a single model. There is no second provider and no independent reader. Pass B is a different instruction over the same text by the same reader, so agreement between passes measures prompt sensitivity, not truth.</li>
+<li>The MF-2 key is five metrics, hand-built, and read from the same table as the extraction. 5 of 5 there shows the pipeline carries a second district end to end; it is not evidence of generalization.</li>
+<li>The definitions chunks have few gold counterparts by nature: the key covers only the BUILDING COVERAGE and IMPERVIOUS COVER definitions, so 2 of 2 is a narrow result.</li>
+<li>Two-pass agreement figures: SF-3 core 95.7% (ceiling, pass B derived from pass A), Subchapter F 5.4% exact-key / 52.4% metric-level, definitions 68.6%.</li>
+<h2>Not done</h2>
+<li>Nothing in the chunk corpus. The unseen district run covers one district only (MF-2), five metrics.</li>
+<li>Out of scope: watershed and Environmental Criteria Manual impervious limits, compatibility standards, historic and neighborhood overlays.</li>

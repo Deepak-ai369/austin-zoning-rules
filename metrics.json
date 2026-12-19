@@ -1,0 +1,805 @@
+{
+ "subf": {
+  "chunks": 18,
+  "records": {
+   "A": 35,
+   "B": 24
+  },
+  "verbatim": {
+   "A": [
+    35,
+    35
+   ],
+   "B": [
+    24,
+    24
+   ]
+  },
+  "agreement": {
+   "agreed": 3,
+   "union": 56,
+   "rate": 0.054,
+   "queue": 53
+  },
+  "gold": {
+   "A": [
+    5,
+    7
+   ],
+   "B": [
+    1,
+    7
+   ],
+   "gold_rules": 7
+  },
+  "per_chunk": [
+   [
+    "c007",
+    1,
+    1,
+    0.0
+   ],
+   [
+    "c008",
+    1,
+    1,
+    1.0
+   ],
+   [
+    "c009",
+    3,
+    2,
+    0.0
+   ],
+   [
+    "c010",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "c011",
+    1,
+    1,
+    0.0
+   ],
+   [
+    "c012",
+    2,
+    1,
+    0.0
+   ],
+   [
+    "c013",
+    2,
+    1,
+    0.0
+   ],
+   [
+    "c014",
+    1,
+    1,
+    0.0
+   ],
+   [
+    "c015",
+    1,
+    1,
+    0.0
+   ],
+   [
+    "c016",
+    3,
+    2,
+    0.0
+   ],
+   [
+    "c017",
+    5,
+    2,
+    0.0
+   ],
+   [
+    "c018",
+    1,
+    1,
+    1.0
+   ],
+   [
+    "c019",
+    1,
+    1,
+    0.0
+   ],
+   [
+    "c020",
+    1,
+    1,
+    1.0
+   ],
+   [
+    "c021",
+    1,
+    1,
+    0.0
+   ],
+   [
+    "c022",
+    6,
+    3,
+    0.0
+   ],
+   [
+    "c023",
+    2,
+    1,
+    0.0
+   ],
+   [
+    "c024",
+    1,
+    1,
+    0.0
+   ]
+  ],
+  "agreement_metric_level": {
+   "agreed": 11,
+   "union": 21,
+   "rate": 0.524,
+   "queue": 10,
+   "note": "matched on metric_key only; clause ids differ by design between passes"
+  },
+  "per_chunk_metric_level": [
+   [
+    "c007",
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    "c008",
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    "c009",
+    3,
+    2,
+    1,
+    1
+   ],
+   [
+    "c010",
+    2,
+    2,
+    1,
+    1
+   ],
+   [
+    "c011",
+    1,
+    1,
+    2,
+    0
+   ],
+   [
+    "c012",
+    2,
+    1,
+    1,
+    0
+   ],
+   [
+    "c013",
+    2,
+    1,
+    1,
+    0
+   ],
+   [
+    "c014",
+    1,
+    1,
+    1,
+    0
+   ],
+   [
+    "c015",
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    "c016",
+    3,
+    2,
+    1,
+    0
+   ],
+   [
+    "c017",
+    5,
+    2,
+    2,
+    0
+   ],
+   [
+    "c018",
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    "c019",
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    "c020",
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    "c021",
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    "c022",
+    6,
+    3,
+    2,
+    0
+   ],
+   [
+    "c023",
+    2,
+    1,
+    1,
+    1
+   ],
+   [
+    "c024",
+    1,
+    1,
+    1,
+    1
+   ]
+  ]
+ },
+ "sf3": {
+  "agreement": {
+   "c001": {
+    "A": {
+     "rules": 10,
+     "verbatim": 10,
+     "verbatim_rate": 1.0
+    },
+    "B": {
+     "rules": 10,
+     "verbatim": 10,
+     "verbatim_rate": 1.0
+    },
+    "compare": {
+     "a": 10,
+     "b": 10,
+     "union": 10,
+     "agreed": 10,
+     "agreement_rate": 1.0
+    },
+    "gold": {
+     "A": {
+      "gold_rules": 11,
+      "correct": 10,
+      "detail": [
+       {
+        "metric": "far",
+        "result": "missed"
+       }
+      ]
+     },
+     "B": {
+      "gold_rules": 11,
+      "correct": 10,
+      "detail": [
+       {
+        "metric": "far",
+        "result": "missed"
+       }
+      ]
+     }
+    }
+   },
+   "c002": {
+    "A": {
+     "rules": 4,
+     "verbatim": 4,
+     "verbatim_rate": 1.0
+    },
+    "B": {
+     "rules": 4,
+     "verbatim": 4,
+     "verbatim_rate": 1.0
+    },
+    "compare": {
+     "a": 4,
+     "b": 4,
+     "union": 4,
+     "agreed": 4,
+     "agreement_rate": 1.0
+    },
+    "gold": {
+     "A": {
+      "gold_rules": 1,
+      "correct": 1,
+      "detail": []
+     },
+     "B": {
+      "gold_rules": 1,
+      "correct": 1,
+      "detail": []
+     }
+    }
+   },
+   "c003": {
+    "A": {
+     "rules": 15,
+     "verbatim": 15,
+     "verbatim_rate": 1.0
+    },
+    "B": {
+     "rules": 15,
+     "verbatim": 15,
+     "verbatim_rate": 1.0
+    },
+    "compare": {
+     "a": 14,
+     "b": 14,
+     "union": 14,
+     "agreed": 13,
+     "agreement_rate": 0.929
+    },
+    "gold": {
+     "A": {
+      "gold_rules": 10,
+      "correct": 7,
+      "detail": [
+       {
+        "metric": "street_side_yard",
+        "result": "wrong",
+        "got": 5,
+        "want": null
+       },
+       {
+        "metric": "street_side_yard",
+        "result": "wrong",
+        "got": 5,
+        "want": 10
+       },
+       {
+        "metric": "far",
+        "result": "wrong",
+        "got": 0.55,
+        "want": 0.65
+       }
+      ]
+     },
+     "B": {
+      "gold_rules": 10,
+      "correct": 6,
+      "detail": [
+       {
+        "metric": "front_yard",
+        "result": "wrong",
+        "got": 13,
+        "want": 15
+       },
+       {
+        "metric": "street_side_yard",
+        "result": "wrong",
+        "got": 10,
+        "want": null
+       },
+       {
+        "metric": "impervious_cover",
+        "result": "wrong",
+        "got": 40,
+        "want": 45
+       },
+       {
+        "metric": "far",
+        "result": "wrong",
+        "got": 0.65,
+        "want": 0.55
+       }
+      ]
+     }
+    }
+   },
+   "c004": {
+    "A": {
+     "rules": 2,
+     "verbatim": 2,
+     "verbatim_rate": 1.0
+    },
+    "B": {
+     "rules": 2,
+     "verbatim": 2,
+     "verbatim_rate": 1.0
+    },
+    "compare": {
+     "a": 2,
+     "b": 2,
+     "union": 2,
+     "agreed": 2,
+     "agreement_rate": 1.0
+    },
+    "gold": {
+     "A": {
+      "gold_rules": 1,
+      "correct": 0,
+      "detail": [
+       {
+        "metric": "front_yard",
+        "result": "wrong",
+        "got": null,
+        "want": null
+       }
+      ]
+     },
+     "B": {
+      "gold_rules": 1,
+      "correct": 0,
+      "detail": [
+       {
+        "metric": "front_yard",
+        "result": "wrong",
+        "got": null,
+        "want": null
+       }
+      ]
+     }
+    }
+   },
+   "c005": {
+    "A": {
+     "rules": 13,
+     "verbatim": 13,
+     "verbatim_rate": 1.0
+    },
+    "B": {
+     "rules": 13,
+     "verbatim": 13,
+     "verbatim_rate": 1.0
+    },
+    "compare": {
+     "a": 12,
+     "b": 12,
+     "union": 12,
+     "agreed": 11,
+     "agreement_rate": 0.917
+    },
+    "gold": {
+     "A": {
+      "gold_rules": 13,
+      "correct": 7,
+      "detail": [
+       {
+        "metric": "street_side_yard",
+        "result": "wrong",
+        "got": 5,
+        "want": null
+       },
+       {
+        "metric": "street_side_yard",
+        "result": "wrong",
+        "got": 5,
+        "want": 10
+       },
+       {
+        "metric": "building_coverage",
+        "result": "wrong",
+        "got": null,
+        "want": null
+       },
+       {
+        "metric": "impervious_cover",
+        "result": "wrong",
+        "got": null,
+        "want": null
+       },
+       {
+        "metric": "subf_applicability",
+        "result": "missed"
+       },
+       {
+        "metric": "projection",
+        "result": "wrong",
+        "got": 2,
+        "want": 3
+       }
+      ]
+     },
+     "B": {
+      "gold_rules": 13,
+      "correct": 8,
+      "detail": [
+       {
+        "metric": "street_side_yard",
+        "result": "wrong",
+        "got": 10,
+        "want": null
+       },
+       {
+        "metric": "building_coverage",
+        "result": "wrong",
+        "got": null,
+        "want": null
+       },
+       {
+        "metric": "impervious_cover",
+        "result": "wrong",
+        "got": null,
+        "want": null
+       },
+       {
+        "metric": "subf_applicability",
+        "result": "missed"
+       },
+       {
+        "metric": "projection",
+        "result": "wrong",
+        "got": 3,
+        "want": 2
+       }
+      ]
+     }
+    }
+   },
+   "c006": {
+    "A": {
+     "rules": 4,
+     "verbatim": 4,
+     "verbatim_rate": 1.0
+    },
+    "B": {
+     "rules": 4,
+     "verbatim": 4,
+     "verbatim_rate": 1.0
+    },
+    "compare": {
+     "a": 4,
+     "b": 4,
+     "union": 4,
+     "agreed": 4,
+     "agreement_rate": 1.0
+    },
+    "gold": {
+     "A": {
+      "gold_rules": 3,
+      "correct": 1,
+      "detail": [
+       {
+        "metric": "projection",
+        "result": "wrong",
+        "got": 2,
+        "want": 3
+       },
+       {
+        "metric": "interior_side_yard",
+        "result": "missed"
+       }
+      ]
+     },
+     "B": {
+      "gold_rules": 3,
+      "correct": 1,
+      "detail": [
+       {
+        "metric": "projection",
+        "result": "wrong",
+        "got": 3,
+        "want": 2
+       },
+       {
+        "metric": "interior_side_yard",
+        "result": "missed"
+       }
+      ]
+     }
+    }
+   }
+  },
+  "gold": {
+   "by_chunk": {
+    "c001": {
+     "A": {
+      "gold": 11,
+      "correct": 10,
+      "detail": [
+       [
+        "SF3-FAR-TABLE",
+        "missed"
+       ]
+      ]
+     },
+     "B": {
+      "gold": 11,
+      "correct": 10,
+      "detail": [
+       [
+        "SF3-FAR-TABLE",
+        "missed"
+       ]
+      ]
+     }
+    },
+    "c002": {
+     "A": {
+      "gold": 1,
+      "correct": 1,
+      "detail": []
+     },
+     "B": {
+      "gold": 1,
+      "correct": 1,
+      "detail": []
+     }
+    },
+    "c003": {
+     "A": {
+      "gold": 10,
+      "correct": 9,
+      "detail": [
+       [
+        "SF3-STREET-SIDE-YARD-DUPLEX-L1",
+        "wrong",
+        5,
+        null
+       ]
+      ]
+     },
+     "B": {
+      "gold": 10,
+      "correct": 7,
+      "detail": [
+       [
+        "SF3-STREET-SIDE-YARD-DUPLEX-L1",
+        "wrong",
+        5,
+        null
+       ],
+       [
+        "SF3-FAR-DUPLEX",
+        "wrong",
+        0.65,
+        0.55
+       ],
+       [
+        "SF3-FAR-THREE-UNIT",
+        "wrong",
+        0.55,
+        0.65
+       ]
+      ]
+     }
+    },
+    "c004": {
+     "A": {
+      "gold": 1,
+      "correct": 1,
+      "detail": []
+     },
+     "B": {
+      "gold": 1,
+      "correct": 1,
+      "detail": []
+     }
+    },
+    "c005": {
+     "A": {
+      "gold": 13,
+      "correct": 11,
+      "detail": [
+       [
+        "SF3-SMALL-LOT-STREET-SIDE-L1",
+        "wrong",
+        5,
+        null
+       ],
+       [
+        "SF3-SMALL-LOT-SUBF-NA",
+        "missed"
+       ]
+      ]
+     },
+     "B": {
+      "gold": 13,
+      "correct": 9,
+      "detail": [
+       [
+        "SF3-SMALL-LOT-STREET-SIDE-L1",
+        "wrong",
+        5,
+        null
+       ],
+       [
+        "SF3-SMALL-LOT-SUBF-NA",
+        "missed"
+       ],
+       [
+        "SF3-SMALL-LOT-PROJECTION-2FT",
+        "wrong",
+        3,
+        2
+       ],
+       [
+        "SF3-SMALL-LOT-PROJECTION-3FT",
+        "wrong",
+        2,
+        3
+       ]
+      ]
+     }
+    },
+    "c006": {
+     "A": {
+      "gold": 3,
+      "correct": 2,
+      "detail": [
+       [
+        "PROJ-RAMP-SIDE-3FT",
+        "missed"
+       ]
+      ]
+     },
+     "B": {
+      "gold": 3,
+      "correct": 2,
+      "detail": [
+       [
+        "PROJ-RAMP-SIDE-3FT",
+        "missed"
+       ]
+      ]
+     }
+    }
+   },
+   "totals": {
+    "A": {
+     "correct": 34,
+     "gold": 39,
+     "rate": 0.872
+    },
+    "B": {
+     "correct": 30,
+     "gold": 39,
+     "rate": 0.769
+    }
+   }
+  }
+ },
+ "totals": {
+  "chunks": 24,
+  "records": 155,
+  "gold_A": [
+   39,
+   46
+  ],
+  "gold_B": [
+   31,
+   46
+  ]
+ }
+}
