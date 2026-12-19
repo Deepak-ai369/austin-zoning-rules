@@ -1,0 +1,436 @@
+Gemini said
+
+{
+"chunk_id": "c003",
+"clause_id": "25-2-773",
+"rules": [
+{
+"metric": "minimum lot area",
+"metric_key": "lot_area",
+"value": 5750,
+"unit": "square feet",
+"clause_id": "25-2-773(B)(1)",
+"conditions": [
+"For a duplex, two-unit, and three-unit residential use"
+],
+"quote": "minimum lot area is 5,750 square feet"
+},
+{
+"metric": "minimum front yard setback",
+"metric_key": "front_yard",
+"value": 15,
+"unit": "feet",
+"clause_id": "25-2-773(B)(2)",
+"conditions": [
+"For a duplex, two-unit, and three-unit residential use"
+],
+"quote": "minimum front yard setback is 15 feet"
+},
+{
+"metric": "minimum rear yard setback",
+"metric_key": "rear_yard",
+"value": 5,
+"unit": "feet",
+"clause_id": "25-2-773(B)(3)(b)",
+"conditions": [
+"For a duplex, two-unit, and three-unit residential use",
+"lot is adjacent to an alley or another lot with a use permitted in a multifamily base zoning district or less restrictive base zoning district"
+],
+"quote": "five feet when the lot is adjacent to:"
+},
+{
+"metric": "minimum street-side yard setback",
+"metric_key": "street_side_yard",
+"value": 5,
+"unit": "feet",
+"clause_id": "25-2-773(B)(4)",
+"conditions": [
+"lot located on a corner",
+"on a Level 1 street",
+"greater of five feet from the property line or 10 feet from curb"
+],
+"quote": "on a Level 1 street is the greater of five feet from the property line or 10 feet from curb"
+},
+{
+"metric": "minimum street-side yard setback",
+"metric_key": "street_side_yard",
+"value": 10,
+"unit": "feet",
+"clause_id": "25-2-773(B)(4)",
+"conditions": [
+"lot located on a corner",
+"on a Level 1 street",
+"greater of five feet from the property line or 10 feet from curb, or in the absence of curbs, from the edge of the pavement"
+],
+"quote": "10 feet from curb, or in the absence of curbs, from the edge of the pavement"
+},
+{
+"metric": "minimum street-side yard setback",
+"metric_key": "street_side_yard",
+"value": 10,
+"unit": "feet",
+"clause_id": "25-2-773(B)(4)",
+"conditions": [
+"lot located on a corner",
+"on a Level 2, Level 3, or Level 4 street"
+],
+"quote": "on a Level 2, Level 3, or Level 4 street is 10 feet from the property line"
+},
+{
+"metric": "minimum number of street-facing entrances",
+"metric_key": "entrances",
+"value": 1,
+"unit": "entrances",
+"clause_id": "25-2-773(B)(5)",
+"conditions": [
+"For a duplex, two-unit, and three-unit residential use"
+],
+"quote": "minimum number of street-facing entrances is one"
+},
+{
+"metric": "maximum building coverage",
+"metric_key": "building_coverage",
+"value": 40,
+"unit": "percent",
+"clause_id": "25-2-773(B)(6)",
+"conditions": [
+"For a duplex, two-unit, and three-unit residential use"
+],
+"quote": "maximum building coverage is 40 percent"
+},
+{
+"metric": "maximum impervious cover",
+"metric_key": "impervious_cover",
+"value": 45,
+"unit": "percent",
+"clause_id": "25-2-773(B)(7)",
+"conditions": [
+"For a duplex, two-unit, and three-unit residential use"
+],
+"quote": "maximum impervious cover is 45 percent"
+},
+{
+"metric": "porch projection distance from front lot line",
+"metric_key": "projection",
+"value": 15,
+"unit": "feet",
+"clause_id": "25-2-773(C)(1)(b)",
+"conditions": [
+"porch that projects into the front yard"
+],
+"quote": "A porch that projects into the front yard must be at least 15 feet from the front lot line."
+},
+{
+"metric": "porch roof or overhang distance from front lot line",
+"metric_key": "projection",
+"value": 13,
+"unit": "feet",
+"clause_id": "25-2-773(C)(1)(c)",
+"conditions": [
+"porch roof or overhang"
+],
+"quote": "A porch roof or overhang must be at least 13 feet from the front lot line."
+},
+{
+"metric": "impervious cover in a front yard",
+"metric_key": "impervious_cover",
+"value": 40,
+"unit": "percent",
+"clause_id": "25-2-773(C)(2)",
+"conditions": [
+"in a front yard",
+"not waived by the director for unsafe backing requiring a circular driveway or turnaround in the front yard"
+],
+"quote": "Impervious cover in a front yard may not exceed 40 percent."
+},
+{
+"metric": "parking spaces in the front street yard",
+"metric_key": "other",
+"value": 4,
+"unit": null,
+"clause_id": "25-2-773(C)(2)",
+"conditions": [
+"located in the front street yard"
+],
+"quote": "Not more than four parking spaces may be located in the front street yard"
+},
+{
+"metric": "parking spaces in the front street yard and side street yard combined",
+"metric_key": "other",
+"value": 4,
+"unit": null,
+"clause_id": "25-2-773(C)(2)",
+"conditions": [
+"corner lot",
+"located in the front street yard and side street yard combined"
+],
+"quote": "for a corner lot, not more than four parking spaces may be located in the front street yard and side street yard combined."
+},
+{
+"metric": "parking structure distance behind the building façade",
+"metric_key": "projection",
+"value": 20,
+"unit": "feet",
+"clause_id": "25-2-773(C)(3)",
+"conditions": [
+"parking structure with an entrance that faces a front yard abutting public right-of-way",
+"width of the parking structure may not exceed the width of the building façade as measured parallel to the front lot line"
+],
+"quote": "If a parking structure with an entrance that faces a front yard abutting public right-of-way is less than 20 feet behind the building façade"
+},
+{
+"metric": "clear height for gross floor area",
+"metric_key": "height",
+"value": 6,
+"unit": "feet",
+"clause_id": "25-2-773(E)",
+"conditions": [
+"enclosed area of all floors in a building included in gross floor area"
+],
+"quote": "clear height of more than six feet"
+},
+{
+"metric": "existing dwelling unit minimum age",
+"metric_key": "other",
+"value": 20,
+"unit": null,
+"clause_id": "25-2-773(E)",
+"conditions": [
+"constructed on or after January 1, 1961",
+"exclude preserved square footage from gross floor area if requirements in Subsection (F) are met"
+],
+"quote": "constructed on or after January 1, 1961, and is at least 20 years old"
+},
+{
+"metric": "maximum floor-to-area ratio for the site",
+"metric_key": "far",
+"value": 0.55,
+"unit": "ratio",
+"clause_id": "25-2-773(E)(3)",
+"conditions": [
+"duplex or two-unit residential use",
+"greater of 0.55 or 3,200 square feet"
+],
+"quote": "The maximum floor-to-area ratio for the site is the greater of 0.55 or 3,200 square feet."
+},
+{
+"metric": "maximum floor-to-area ratio for the site",
+"metric_key": "gfa",
+"value": 3200,
+"unit": "square feet",
+"clause_id": "25-2-773(E)(3)",
+"conditions": [
+"duplex or two-unit residential use",
+"greater of 0.55 or 3,200 square feet"
+],
+"quote": "The maximum floor-to-area ratio for the site is the greater of 0.55 or 3,200 square feet."
+},
+{
+"metric": "maximum dwelling unit floor-to-area ratio",
+"metric_key": "far",
+"value": 0.4,
+"unit": "ratio",
+"clause_id": "25-2-773(E)(3)",
+"conditions": [
+"duplex or two-unit residential use",
+"except for an existing dwelling unit",
+"greater of 0.4 or 2,300 square feet"
+],
+"quote": "Except for an existing dwelling unit, a dwelling unit may not exceed the greater of 0.4 or 2,300 square feet."
+},
+{
+"metric": "maximum dwelling unit size",
+"metric_key": "unit_size",
+"value": 2300,
+"unit": "square feet",
+"clause_id": "25-2-773(E)(3)",
+"conditions": [
+"duplex or two-unit residential use",
+"except for an existing dwelling unit",
+"greater of 0.4 or 2,300 square feet"
+],
+"quote": "Except for an existing dwelling unit, a dwelling unit may not exceed the greater of 0.4 or 2,300 square feet."
+},
+{
+"metric": "maximum floor-to-area ratio for the site",
+"metric_key": "far",
+"value": 0.65,
+"unit": "ratio",
+"clause_id": "25-2-773(E)(3)",
+"conditions": [
+"three-unit residential use",
+"greater of 0.65 or 4,350 square feet"
+],
+"quote": "The maximum floor-to-area ratio for the site is the greater of 0.65 or 4,350 square feet."
+},
+{
+"metric": "maximum floor-to-area ratio for the site",
+"metric_key": "gfa",
+"value": 4350,
+"unit": "square feet",
+"clause_id": "25-2-773(E)(3)",
+"conditions": [
+"three-unit residential use",
+"greater of 0.65 or 4,350 square feet"
+],
+"quote": "The maximum floor-to-area ratio for the site is the greater of 0.65 or 4,350 square feet."
+},
+{
+"metric": "maximum dwelling unit floor-to-area ratio",
+"metric_key": "far",
+"value": 0.4,
+"unit": "ratio",
+"clause_id": "25-2-773(E)(3)",
+"conditions": [
+"three-unit residential use",
+"except for an existing dwelling unit",
+"greater of 0.4 or 2,300 square feet"
+],
+"quote": "Except for an existing dwelling unit, a dwelling unit may not exceed the greater of 0.4 or 2,300 square feet."
+},
+{
+"metric": "maximum dwelling unit size",
+"metric_key": "unit_size",
+"value": 2300,
+"unit": "square feet",
+"clause_id": "25-2-773(E)(3)",
+"conditions": [
+"three-unit residential use",
+"except for an existing dwelling unit",
+"greater of 0.4 or 2,300 square feet"
+],
+"quote": "Except for an existing dwelling unit, a dwelling unit may not exceed the greater of 0.4 or 2,300 square feet."
+},
+{
+"metric": "two dwelling units maximum floor-to-area ratio",
+"metric_key": "far",
+"value": 0.55,
+"unit": "ratio",
+"clause_id": "25-2-773(E)(3)",
+"conditions": [
+"three-unit residential use",
+"except for two existing dwelling units",
+"if an existing unit on the site is not preserved",
+"greater of 0.55 or 3,200 square feet"
+],
+"quote": "two dwelling units may not exceed the greater of 0.55 or 3,200 square feet if an existing unit on the site is not preserved"
+},
+{
+"metric": "two dwelling units maximum size",
+"metric_key": "gfa",
+"value": 3200,
+"unit": "square feet",
+"clause_id": "25-2-773(E)(3)",
+"conditions": [
+"three-unit residential use",
+"except for two existing dwelling units",
+"if an existing unit on the site is not preserved",
+"greater of 0.55 or 3,200 square feet"
+],
+"quote": "two dwelling units may not exceed the greater of 0.55 or 3,200 square feet if an existing unit on the site is not preserved"
+},
+{
+"metric": "two dwelling units maximum floor-to-area ratio",
+"metric_key": "far",
+"value": 0.65,
+"unit": "ratio",
+"clause_id": "25-2-773(E)(3)",
+"conditions": [
+"three-unit residential use",
+"except for two existing dwelling units",
+"if an existing unit on the site is preserved under Subsection (F)",
+"greater of 0.65 or 4,350 square feet"
+],
+"quote": "two dwelling units may not exceed the greater of 0.65 or 4,350 square feet if an existing unit on the site is preserved under Subsection (F)."
+},
+{
+"metric": "two dwelling units maximum size",
+"metric_key": "gfa",
+"value": 4350,
+"unit": "square feet",
+"clause_id": "25-2-773(E)(3)",
+"conditions": [
+"three-unit residential use",
+"except for two existing dwelling units",
+"if an existing unit on the site is preserved under Subsection (F)",
+"greater of 0.65 or 4,350 square feet"
+],
+"quote": "two dwelling units may not exceed the greater of 0.65 or 4,350 square feet if an existing unit on the site is preserved under Subsection (F)."
+},
+{
+"metric": "preservation of existing dwelling unit",
+"metric_key": "other",
+"value": 50,
+"unit": "percent",
+"clause_id": "25-2-773(F)",
+"conditions": [
+"existing dwelling unit constructed on or before December 31, 1960",
+"applicant chooses to preserve an existing dwelling unit and wants preserved square footage excluded from gross floor area"
+],
+"quote": "The property owner must preserve at least 50 percent of the existing dwelling unit and 100 percent of the street-facing façade."
+},
+{
+"metric": "preservation of street-facing façade",
+"metric_key": "other",
+"value": 100,
+"unit": "percent",
+"clause_id": "25-2-773(F)",
+"conditions": [
+"existing dwelling unit constructed on or before December 31, 1960",
+"applicant chooses to preserve an existing dwelling unit and wants preserved square footage excluded from gross floor area"
+],
+"quote": "The property owner must preserve at least 50 percent of the existing dwelling unit and 100 percent of the street-facing façade."
+},
+{
+"metric": "limit on remodeling and alterations from front façade",
+"metric_key": "other",
+"value": 15,
+"unit": "feet",
+"clause_id": "25-2-773(F)",
+"conditions": [
+"existing dwelling unit constructed on or before December 31, 1960",
+"structure with a front-gabled, shed roof or flat roof form",
+"lesser of 15 feet from the front façade of the existing dwelling unit or one-half of the width of the front wall of the existing dwelling unit"
+],
+"quote": "For a structure with a front-gabled, shed roof or flat roof form, the property owner must limit remodeling and alterations to the lesser of 15 feet from the front façade of the existing dwelling unit or one-half of
+ the width of the front wall of the existing dwelling uni
+t."
+},
+{
+"metric": "clearance on the side of existing dwelling unit",
+"metric_key": "other",
+"value": 15,
+"unit": "feet",
+"clause_id": "25-2-773(F)",
+"conditions": [
+"existing dwelling unit constructed on or before December 31, 1960",
+"development requires a 15-foot clearance on the side of the existing dwelling unit to build other allowable dwelling units"
+],
+"quote": "If the development requires a 15-foot clearance on the side of the existing dwelling unit to build other allowable dwelling units"
+},
+{
+"metric": "existing dwelling unit minimum age",
+"metric_key": "other",
+"value": 20,
+"unit": null,
+"clause_id": "25-2-773(F)(3)",
+"conditions": [
+"existing dwelling unit constructed on or after January 1, 1961",
+"applicant chooses to preserve an existing dwelling unit and wants preserved square footage excluded from gross floor area"
+],
+"quote": "If the existing dwelling unit was constructed on or after January 1, 1961, and is at least 20 years old"
+},
+{
+"metric": "preservation of existing dwelling unit",
+"metric_key": "other",
+"value": 50,
+"unit": "percent",
+"clause_id": "25-2-773(F)(3)",
+"conditions": [
+"existing dwelling unit constructed on or after January 1, 1961, and is at least 20 years old",
+"applicant chooses to preserve an existing dwelling unit and wants preserved square footage excluded from gross floor area"
+],
+"quote": "the property owner must preserve at least 50 percent of the existing dwelling unit."
+}
+]
+}   

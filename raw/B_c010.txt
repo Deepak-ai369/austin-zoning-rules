@@ -1,0 +1,21 @@
+Gemini said
+
+{
+"chunk_id": "c009",
+"clause_id": "Subchapter F 1.3",
+"rules": [
+{
+"metric": "acres of land",
+"metric_key": "lot_area",
+"value": 698.7,
+"unit": null,
+"clause_id": "Subchapter F 1.3.2",
+"conditions": [
+"exception: Subchapter does not apply to the Mueller Planned Unit Development",
+"approximately",
+"zoned as a planned unit development (PUD) district by Ordinance Number 040826-61"
+],
+"quote": "This Subchapter does not apply to the approximately 698.7 acres of land known as the Mueller Planned Unit Development, which was zoned as a planned unit development (PUD) district by Ordinance Number 040826-61."
+}
+]
+}

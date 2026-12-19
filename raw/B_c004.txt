@@ -1,0 +1,1207 @@
+Gemini said
+
+{
+"chunk_id": "c001",
+"clause_id": "25-2-492(D)",
+"rules": [
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 43560,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: LA"
+],
+"quote": "| MINIMUM LOT SIZE (square feet): | 43,560 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 43560,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: RR"
+],
+"quote": "43,560 | 10,000 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 10000,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-1"
+],
+"quote": "43,560 | 10,000 | 5,750 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 5750,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-2"
+],
+"quote": "10,000 | 5,750 | 5,750 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 5750,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-3"
+],
+"quote": "5,750 | 5,750 |  4  |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 5750,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-5"
+],
+"quote": " 5  | 5,750 | 5,750 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 5750,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-6"
+],
+"quote": "5,750 | 5,750 | 8,000 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 8000,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-1"
+],
+"quote": "5,750 | 8,000 | 8,000 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 8000,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-2"
+],
+"quote": "8,000 | 8,000 | 8,000 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 8000,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-3"
+],
+"quote": "8,000 | 8,000 | 8,000 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 8000,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-4"
+],
+"quote": "8,000 | 8,000 | 8,000 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 8000,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-5"
+],
+"quote": "8,000 | 8,000 | 8,000 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 8000,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-6"
+],
+"quote": "8,000 | 8,000 | — |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 5750,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: NO"
+],
+"quote": "— | 5,750 | 5,750 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 5750,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: LO"
+],
+"quote": "5,750 | 5,750 | 5,750 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 5750,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: GO"
+],
+"quote": "5,750 | 5,750 | 20,000 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 20000,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: CR"
+],
+"quote": "5,750 | 20,000 | 5,750 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 5750,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: LR"
+],
+"quote": "20,000 | 5,750 | 5,750 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 5750,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: GR"
+],
+"quote": "5,750 | 5,750 | 5,750 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 5750,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: L"
+],
+"quote": "5,750 | 5,750 | — |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 43560,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: W/LO",
+"footnote 11: See Section 25-2-584 (Warehouse/Limited Office (W/LO) District Regulations)"
+],
+"quote": "— | 43,560  11  | 5,750 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 5750,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: CS"
+],
+"quote": "43,560  11  | 5,750 | 5,750 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 5750,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: CS-1"
+],
+"quote": "5,750 | 5,750 | 20,000 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 20000,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: CH",
+"footnote 12: See Section 25-2-582 (Commercial Highway District Regulations)"
+],
+"quote": "5,750 | 20,000 | 43,560 |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 43560,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: IP"
+],
+"quote": "20,000 | 43,560 | 50 acres |"
+},
+{
+"metric": "MINIMUM LOT SIZE (square feet)",
+"metric_key": "lot_area",
+"value": 5750,
+"unit": "square feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: LI"
+],
+"quote": "50 acres | 5,750 |  14  |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 100,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: LA"
+],
+"quote": "| MINIMUM LOT WIDTH: | 100 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 100,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: RR"
+],
+"quote": "100 | 60 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 60,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-1"
+],
+"quote": "100 | 60 | 50 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 50,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-2"
+],
+"quote": "60 | 50 | 50 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 50,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-3"
+],
+"quote": "50 | 50 |  4  |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 50,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-5"
+],
+"quote": " 5  | 50 | 50 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 50,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-6"
+],
+"quote": "50 | 50 | 50 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 50,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-1"
+],
+"quote": "50 | 50 | 50 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 50,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-2"
+],
+"quote": "50 | 50 | 50 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 50,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-3"
+],
+"quote": "50 | 50 | 50 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 50,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-4"
+],
+"quote": "50 | 50 | 50 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 50,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-5"
+],
+"quote": "50 | 50 | 50 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 50,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-6"
+],
+"quote": "50 | 50 | — |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 50,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: NO"
+],
+"quote": "— | 50 | 50 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 50,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: LO"
+],
+"quote": "50 | 50 | 50 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 50,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: GO"
+],
+"quote": "50 | 50 | 100 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 100,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: CR"
+],
+"quote": "50 | 100 | 50 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 50,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: LR"
+],
+"quote": "100 | 50 | 50 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 50,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: GR"
+],
+"quote": "50 | 50 | 50 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 50,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: L"
+],
+"quote": "50 | 50 | — |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 100,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: W/LO"
+],
+"quote": "— | 100 | 50 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 50,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: CS"
+],
+"quote": "100 | 50 | 50 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 50,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: CS-1"
+],
+"quote": "50 | 50 | 100 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 100,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: CH"
+],
+"quote": "50 | 100 | 100 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 100,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: IP"
+],
+"quote": "100 | 100 | 250 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 250,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MI"
+],
+"quote": "100 | 250 | 50 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 50,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: LI"
+],
+"quote": "250 | 50 | 100 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 100,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: R&D"
+],
+"quote": "50 | 100 | 100 |"
+},
+{
+"metric": "MINIMUM LOT WIDTH",
+"metric_key": "lot_width",
+"value": 100,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: DR"
+],
+"quote": "100 | 100 |  15  |"
+},
+{
+"metric": "MINIMUM CORNER LOT WIDTH",
+"metric_key": "lot_width",
+"value": 50,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-5"
+],
+"quote": " 5  | 50 | — |"
+},
+{
+"metric": "MAXIMUM DWELLING UNITS PER LOT",
+"metric_key": "dwelling_units",
+"value": 1,
+"unit": "dwelling units",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: LA"
+],
+"quote": "| MAXIMUM DWELLING UNITS PER LOT: | 1 |"
+},
+{
+"metric": "MAXIMUM DWELLING UNITS PER LOT",
+"metric_key": "dwelling_units",
+"value": 1,
+"unit": "dwelling units",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: RR"
+],
+"quote": "1 | 1 | 3 |"
+},
+{
+"metric": "MAXIMUM DWELLING UNITS PER LOT",
+"metric_key": "dwelling_units",
+"value": 3,
+"unit": "dwelling units",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-1"
+],
+"quote": "1 | 3 | 3 |"
+},
+{
+"metric": "MAXIMUM DWELLING UNITS PER LOT",
+"metric_key": "dwelling_units",
+"value": 3,
+"unit": "dwelling units",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-2"
+],
+"quote": "3 | 3 | 3 |"
+},
+{
+"metric": "MAXIMUM DWELLING UNITS PER LOT",
+"metric_key": "dwelling_units",
+"value": 3,
+"unit": "dwelling units",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-3"
+],
+"quote": "3 | 3 |  4  |"
+},
+{
+"metric": "MAXIMUM DWELLING UNITS PER LOT",
+"metric_key": "dwelling_units",
+"value": 1,
+"unit": "dwelling units",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: DR"
+],
+"quote": "— | 1 |  15  |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 35,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: LA"
+],
+"quote": "| MAXIMUM HEIGHT: | 35 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 35,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: RR"
+],
+"quote": "35 | 35 | 35 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 35,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-1"
+],
+"quote": "35 | 35 | 35 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 35,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-2"
+],
+"quote": "35 | 35 | 35 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 35,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-3"
+],
+"quote": "35 | 35 |  4  |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 35,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-5"
+],
+"quote": " 5  | 35 | 35 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 35,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-6"
+],
+"quote": "35 | 35 | 40 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 40,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-1"
+],
+"quote": "35 | 40 | 40 or 3 stories |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 40,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-2",
+"alternative limit: 3 stories"
+],
+"quote": "40 | 40 or 3 stories | 40 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 40,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-3"
+],
+"quote": "40 or 3 stories | 40 | 60 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 60,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-4"
+],
+"quote": "40 | 60 | 60 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 60,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-5"
+],
+"quote": "60 | 60 | 90 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 90,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-6"
+],
+"quote": "60 | 90 | — |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 35,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: NO",
+"alternative limit: 2 stories"
+],
+"quote": "— | 35 or 2 stories | 40 or 3 stories |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 40,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: LO",
+"alternative limit: 3 stories"
+],
+"quote": "35 or 2 stories | 40 or 3 stories | 60 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 60,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: GO"
+],
+"quote": "40 or 3 stories | 60 | 40 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 40,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: CR"
+],
+"quote": "60 | 40 | 40 or 3 stories |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 40,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: LR",
+"alternative limit: 3 stories"
+],
+"quote": "40 | 40 or 3 stories | 60 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 60,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: GR"
+],
+"quote": "40 or 3 stories | 60 | 200 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 200,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: L"
+],
+"quote": "60 | 200 | 350 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 350,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: CBD"
+],
+"quote": "200 | 350 | 120 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 120,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: DMU"
+],
+"quote": "350 | 120 | 25 or 1 story  11  |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 25,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: W/LO",
+"alternative limit: 1 story",
+"footnote 11: See Section 25-2-584 (Warehouse/Limited Office (W/LO) District Regulations)"
+],
+"quote": "120 | 25 or 1 story  11  | 60 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 60,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: CS"
+],
+"quote": "25 or 1 story  11  | 60 | 60 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 60,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: CS-1"
+],
+"quote": "60 | 60 |  12  |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 60,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: IP"
+],
+"quote": " 12  | 60 | 120 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 120,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MI"
+],
+"quote": "60 | 120 | 60 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 60,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: LI"
+],
+"quote": "120 | 60 | 45 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 45,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: R&D"
+],
+"quote": "60 | 45 | 35 |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 35,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: DR"
+],
+"quote": "45 | 35 |  15  |"
+},
+{
+"metric": "MAXIMUM HEIGHT",
+"metric_key": "height",
+"value": 60,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: AG",
+"footnote 16: See Section 25-2-621 (Agricultural District Regulations)"
+],
+"quote": " 15  | 60 |  17  |"
+},
+{
+"metric": "FRONT YARD",
+"metric_key": "front_yard",
+"value": 40,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: LA"
+],
+"quote": "| FRONT YARD: | 40 |"
+},
+{
+"metric": "FRONT YARD",
+"metric_key": "front_yard",
+"value": 40,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: RR"
+],
+"quote": "40 | 25 |"
+},
+{
+"metric": "FRONT YARD",
+"metric_key": "front_yard",
+"value": 25,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-1"
+],
+"quote": "40 | 25 | 25 |"
+},
+{
+"metric": "FRONT YARD",
+"metric_key": "front_yard",
+"value": 25,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-2"
+],
+"quote": "25 | 25 | 25 |"
+},
+{
+"metric": "FRONT YARD",
+"metric_key": "front_yard",
+"value": 25,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-3"
+],
+"quote": "25 | 25 |  4  |"
+},
+{
+"metric": "FRONT YARD",
+"metric_key": "front_yard",
+"value": 25,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-5"
+],
+"quote": " 5  | 25 | 25 |"
+},
+{
+"metric": "FRONT YARD",
+"metric_key": "front_yard",
+"value": 25,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: SF-6"
+],
+"quote": "25 | 25 | 25 |"
+},
+{
+"metric": "FRONT YARD",
+"metric_key": "front_yard",
+"value": 25,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-1"
+],
+"quote": "25 | 25 | 25 |"
+},
+{
+"metric": "FRONT YARD",
+"metric_key": "front_yard",
+"value": 25,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-2"
+],
+"quote": "25 | 25 | 25 |"
+},
+{
+"metric": "FRONT YARD",
+"metric_key": "front_yard",
+"value": 25,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-3"
+],
+"quote": "25 | 25 | 15 |"
+},
+{
+"metric": "FRONT YARD",
+"metric_key": "front_yard",
+"value": 15,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-4"
+],
+"quote": "25 | 15 | 15 |"
+},
+{
+"metric": "FRONT YARD",
+"metric_key": "front_yard",
+"value": 15,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-5"
+],
+"quote": "15 | 15 | 15 |"
+},
+{
+"metric": "FRONT YARD",
+"metric_key": "front_yard",
+"value": 15,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: MF-6"
+],
+"quote": "15 | 15 | — |"
+},
+{
+"metric": "FRONT YARD",
+"metric_key": "front_yard",
+"value": 25,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: NO"
+],
+"quote": "— | 25 | 25 |"
+},
+{
+"metric": "FRONT YARD",
+"metric_key": "front_yard",
+"value": 25,
+"unit": "feet",
+"clause_id": "25-2-492(D)",
+"conditions": [
+"zoning district: LO"
+],
+"quote": "25 | 25 | 15 |"
+},
+{
+"metric": "FRONT YARD",
+"metric_key": "front_yard",
+"value":

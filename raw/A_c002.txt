@@ -1,0 +1,65 @@
+Gemini said
+
+{
+"chunk_id": "c002",
+"clause_id": "25-2-555",
+"rules": [
+{
+"metric": "rear yard setback",
+"metric_key": "rear_yard",
+"value": 5,
+"unit": "feet",
+"clause_id": "25-2-555(B)",
+"conditions": [
+"for an accessory building that is not more than one story or 15 feet in height"
+],
+"quote": "The rear yard setback is five feet for an accessory building that is not more than one story or 15 feet in height."
+},
+{
+"metric": "height",
+"metric_key": "height",
+"value": 15,
+"unit": "feet",
+"clause_id": "25-2-555(B)",
+"conditions": [
+"for an accessory building that is not more than one story"
+],
+"quote": "The rear yard setback is five feet for an accessory building that is not more than one story or 15 feet in height."
+},
+{
+"metric": "minimum site area",
+"metric_key": "lot_area",
+"value": 18675,
+"unit": "square feet",
+"clause_id": "25-2-555(C)(1)",
+"conditions": [
+"for a retirement housing (small site) use"
+],
+"quote": "For a retirement housing (small site) use:\n the minimum site area is 18,675 square feet;"
+},
+{
+"metric": "dwelling units",
+"metric_key": "dwelling_units",
+"value": 122,
+"unit": "dwelling units",
+"clause_id": "25-2-555(C)(2)",
+"conditions": [
+"for a retirement housing (small site) use",
+"not more than"
+],
+"quote": "(2) \n a site may be developed with not more than 122 dwelling units;"
+},
+{
+"metric": "site area",
+"metric_key": "lot_area",
+"value": 6225,
+"unit": "square feet",
+"clause_id": "25-2-555(C)(3)",
+"conditions": [
+"for a retirement housing (small site) use",
+"required for each dwelling unit"
+],
+"quote": "(3) \n at least 6,225 square feet of site area is required for each dwelling unit;"
+}
+]
+}
